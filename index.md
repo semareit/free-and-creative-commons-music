@@ -20,6 +20,54 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 
 | Artist - Title @ Year, Label | Genre | Added |
 | :-- | :-- | --- |
+| [La Machine de la Mort - Antagonist Killer](https://archive.org/download/the-hour-of-our-death_202611/12%20-%20Antagonist%20Killer.mp3) @ 2008, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - (The) Final Judgement](https://archive.org/download/the-hour-of-our-death_202611/10%20-%20%28The%29%20Final%20Judgement.mp3) @ 2008, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - Un-HolyvVi-sage](https://archive.org/download/the-hour-of-our-death_202611/09%20-%20Un-Holy%20Vi-sage.mp3) @ 2008, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - Graveyard Disko Fuck](https://archive.org/download/the-hour-of-our-death_202611/08%20-%20Graveyard%20Disko%20Fuck.mp3) @ 2008, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - Untold Malefic](https://archive.org/download/the-great-horror_202611/14%20-%20Untold%20Malefic.mp3) @ 2013, Deadknife Records | bassmusic | 2026/11 |
+| [La Machine de la Mort - Virus](https://archive.org/download/the-great-horror_202611/13%20-%20Virus.mp3) @ 2013, Deadknife Records | dubstep | 2026/11 |
+| [La Machine de la Mort - Industrial Grindnoize](https://archive.org/download/the-great-horror_202611/09%20-%20Industrial%20Grindnoize.mp3) @ 2013, Deadknife Records | electro | 2026/11 |
+| [La Machine de la Mort - Danger Zone](https://archive.org/download/the-great-horror_202611/08%20-%20Danger%20Zone.mp3) @ 2013, Deadknife Records | progressive trance | 2026/11 |
+| [La Machine de la Mort - Dance Floor Creeper](https://archive.org/download/the-great-horror_202611/06%20-%20Dance%20Floor%20Creeper.mp3) @ 2013, Deadknife Records | dubstep | 2026/11 |
+| [La Machine de la Mort - Bass Warrior](https://archive.org/download/the-great-horror_202611/04%20-%20Bass%20Warrior.mp3) @ 2013, Deadknife Records | dubstep, bassmusic | 2026/11 |
+| [La Machine de la Mort - Smashing Bodies by Cannibal of the Damned](https://archive.org/download/superstar-armageddon/03%20-%20Smashing%20Bodies%20by%20Cannibal%20of%20the%20Damned.mp3) @ 2013, Deadknife Records | dancecore, dubstep | 2026/11 |
+| [La Machine de la Mort - Thrashing the Tomb](https://archive.org/download/superstar-armageddon/02%20-%20Thrashing%20the%20Tomb.mp3) @ 2013, Deadknife Records | dancecore, dubstep | 2026/11 |
+| [La Machine de la Mort - As the Blood Begins](https://archive.org/download/superstar-armageddon/01%20-%20As%20the%20Blood%20Begins.mp3) @ 2013, Deadknife Records | dancecore, mashup | 2026/11 |
+| [La Machine de la Mort - Quarterlife Crisis (Remix by Blackslider)](https://archive.org/download/rekonstructing-the-sin-3/02%20-%20Quarterlife%20Crisis%20%5BRemix%20by%20Blackslider%5D.mp3) @ 2008, Deadknife Records | industrial, gothic | 2026/11 |
+| [La Machine de la Mort - Tekknytra's Massacre/Stigmatization (The Aftermath Mix by Enthria)](https://archive.org/download/rekonstructing-the-sin-2/29%20-%20Tekknytra%27s%20Massacre_Stigmatization%20%28The%20Aftermath%20Mix%20by%20Enthria%29.mp3) @ 2008, Deadknife Records | ambient, industrial | 2026/11 |
+| [La Machine de la Mort - Septic of the Bleeding (DrainFetusBlood Remix by One Dead Fuck)](https://archive.org/download/rekonstructing-the-sin-2/26%20-%20Septic%20of%20the%20Bleeding%20%28DrainFetusBlood%20Remix%20by%20One%20Dead%20Fuck%29.mp3) @ 2008, Deadknife Records | dark ambient | 2026/11 |
+| [La Machine de la Mort - Death Disko Anthem (Remix by Nova Sol)](https://archive.org/download/rekonstructing-the-sin-2/27%20-%20Death%20Disko%20Anthem%20%28Remix%20by%20Nova%20Sol%29.mp3) @ 2008, Deadknife Records | industrial | 2026/11 |
+| [La Machine de la Mort - Legion of the Dark Ghost (Remix by Selbst-Morder)](https://archive.org/download/rekonstructing-the-sin-2/14%20-%20Legion%20of%20the%20Dark%20Ghost%20%28Remix%20by%20Selbst-Morder%29.mp3) @ 2008, Deadknife Records | ambient | 2026/11 |
+| [La Machine de la Mort - System is Dead (Remix By Souless)](https://archive.org/download/rekonstructing-the-sin-2/09%20-%20System%20is%20Dead%20%28Remix%20By%20Souless%29.mp3) @ 2008, Deadknife Records | hard techno | 2026/11 |
+| [La Machine de la Mort - Bleedzorium (Remix by E.I.D)](https://archive.org/download/rekonstructing-the-sin-2/08%20-%20Bleedzorium%20%28Remix%20by%20E.I.D%29.mp3) @ 2008, Deadknife Records | electronic, experimental | 2026/11 |
+| [La Machine de la Mort - Dysfunktional Murder Disco (Remix by Elektrojudas)](https://archive.org/download/rekonstructing-the-sin-2/05%20-%20Dysfunktional%20Murder%20Disco%20%28Remix%20by%20Elektrojudas%29.mp3) @ 2008, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - Daimonizomai Zaebos](https://archive.org/download/pandemonium_202611/04%20-%20Daimonizomai%20Zaebos.mp3) @ 2012, Deadknife Records | dubstep | 2026/11 |
+| [La Machine de la Mort - Frozen Beast for Salvation](https://archive.org/download/pandemonium_202611/11%20-%20Frozen%20Beast%20for%20Salvation.mp3) @ 2012, Deadknife Records | dubstep | 2026/11 |
+| [La Machine de la Mort - Nihilistic Art](https://archive.org/download/pandemonium_202611/03%20-%20Nihilistic%20Art.mp3) @ 2012, Deadknife Records | dubstep | 2026/11 |
+| [La Machine de la Mort - Diabolicide Violence](https://archive.org/download/pandemonium_202611/07%20-%20Diabolicide%20Violence.mp3) @ 2012, Deadknife Records | dubstep | 2026/11 |
+| [La Machine de la Mort - On Off 15](https://archive.org/download/onoff_202611/15%20-%20On_Off%2015.mp3) @ 2010, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - On Off 14](https://archive.org/download/onoff_202611/14%20-%20On_Off%2014.mp3) @ 2010, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - On Off 01](https://archive.org/download/onoff_202611/01%20-%20On_Off%2001.mp3) @ 2010, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - Wake of Inferno](https://archive.org/download/Metalhead/09%20-%20Wake%20of%20Inferno.mp3) @ 2012, Deadknife Records | electro, dubstep | 2026/11 |
+| [La Machine de la Mort - Magnet Secretion](https://archive.org/download/Deadskin/10%20-%20Magnet%20Secretion.mp3) @ 2010, Deadknife Records | ambient | 2026/11 |
+| [La Machine de la Mort - U Been Gone](https://archive.org/download/disco-strike-back/06%20-%20U%20Been%20Gone.mp3) @ 2012, Deadknife Records | electro house | 2026/11 |
+| [La Machine de la Mort - murdrkult-9999](https://archive.org/download/days-of-murder/20%20-%20murdrkult-9999.mp3) @ 2009, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - Angel Dust & Broken Bones](https://archive.org/download/days-of-murder/19%20-%20Angel%20Dust%20%26%20Broken%20Bones.mp3) @ 2009, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - No Hope of Salvation](https://archive.org/download/days-of-murder/18%20-%20No%20Hope%20of%20Salvation.mp3) @ 2009, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - murdrkult-9996](https://archive.org/download/days-of-murder/11%20-%20murdrkult-9996.mp3) @ 2009, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - Rezurrektion Hallucynation](https://archive.org/download/days-of-murder/10%20-%20Rezurrektion%20Hallucynation.mp3) @ 2009, Deadknife Records | electronic | 2026/11 |
+| [La Machine de la Mort - Reprogramming Cult](https://archive.org/download/cult_20261120/02%20-%20Reprogramming%20Cult.mp3) @ 2010, Deadknife Records | downtempo, electronic | 2026/11 |
+| [La Machine de la Mort - Assassinatron](https://archive.org/download/Assassinatron/08%20-%20Assassinatron.mp3) @ 2011, Deadknife Records | industrial | 2026/11 |
+| [La Machine de la Mort - Bullet Plague](https://archive.org/download/Assassinatron/06%20-%20Bullet%20Plague.mp3) @ 2011, Deadknife Records | industrial | 2026/11 |
+| [La Machine de la Mort - Spit Core](https://archive.org/download/Assassinatron/04%20-%20Spit%20Core.mp3) @ 2011, Deadknife Records | industrial | 2026/11 |
+| [La Machine de la Mort - Your Dead](https://archive.org/download/Assassinatron/03%20-%20Your%20Dead.mp3) @ 2011, Deadknife Records | industrial | 2026/11 |
+| [La Machine de la Mort - Bio-Kill](https://archive.org/download/Assassinatron/02%20-%20Bio-Kill.mp3) @ 2011, Deadknife Records | industrial | 2026/11 |
+| [La Machine de la Mort - Fucking Heroes](https://archive.org/download/Assassinatron/01%20-%20No%20Fucking%20Heroes.mp3) @ 2011, Deadknife Records | industrial | 2026/11 |
+| [La Machine de la Mort - DOOMXORCISM](https://archive.org/download/65-millions-years-ago_202611/05%20-%20DOOMXORCISM.mp3) @ 2012, Deadknife Records | bassmusic | 2026/11 |
+| [La Machine de la Mort - Serial Killer Earth](https://archive.org/download/65-millions-years-ago_202611/03%20-%20Serial%20Killer%20Earth.mp3) @ 2012, Deadknife Records | bassmusic | 2026/11 |
+| [La Machine de la Mort - The Future of Deadstep](https://archive.org/download/65-millions-years-ago_202611/02%20-%20The%20Future%20of%20Deadstep.mp3) @ 2012, Deadknife Records | bassmusic | 2026/11 |
+| [M.Nomized and Pol Silentblock - Déluge (part 2)](https://archive.org/download/deluge_202611/02%20-%20D%C3%A9luge%20%28part%202%29.mp3) @ 2024, Dawn of Darkness | electronica, ambient | 2026/11 |
+| [M.Nomized and Pol Silentblock - Déluge (part 1)](https://archive.org/download/deluge_202611/01%20-%20D%C3%A9luge%20%28part%201%29.mp3) @ 2024, Dawn of Darkness | electronica, ambient | 2026/11 |
 | [WLCM dragon - Entro Disco](https://archive.org/download/wlcm_dragon/03_Entro_Disco.mp3) @ 2012, Huego Necro | electro pop | 2026/11 |
 | [WLCM dragon - Moment Inside](https://archive.org/download/wlcm_dragon/02_Moment_Inside.mp3) @ 2012, Huego Necro | electro pop | 2026/11 |
 | [WLCM dragon - A Prey](https://archive.org/download/wlcm_dragon/01_A_Prey.mp3) @ 2012, Huego Necro | electro pop | 2026/11 |
@@ -128,12 +176,12 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Elastrum vs Astrum - Hemphead](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi503a_elastrum_vs_astrum-hemphead.ogg) @ 2026, Kahvi Collective | electronic, ambient | 2026/09 |
 | [deeload - Zealot](https://archive.org/download/deeload-pulse/deeload%20-%20Zealot.flac) @ 2026, arcaraai music | downtempo, world | 2026/09 |
 | [deeload - Resolver](https://archive.org/download/deeload-pulse/deeload%20-%20Resolver.flac) @ 2026, [arcaraai music](https://archive.org/details/arcaraai-music) | downtempo, world | 2026/09 |
-| [nmi! - Waxcloth (Amiga Version)](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-19-Waxcloth_%28Amiga_Version%29.mp3) @ 2026, Der kleine gruene Wuerfel | electro | 2026/08 |
-| [nmi! - Laden Laeuft (HP Version)](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-16-Laden_Laeuft_%28HP%20Version%29.mp3) @ 2026, Der kleine gruene Wuerfel | chipmusic | 2026/08 |
-| [nmi! - The Cat](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-12-The_Cat.mp3) @ 2026, Der kleine gruene Wuerfel | electro | 2026/08 |
-| [nmi! - Stand Punkt+](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-09-Stand_Punk%2B.mp3) @ 2026, Der kleine gruene Wuerfel | industrial | 2026/08 |
-| [nmi! - Waxcloth (Ace Ed Version)](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-07-Waxcloth_%28Ace_Ed_Version%29.mp3) @ 2026, Der kleine gruene Wuerfel | electro techno | 2026/08 |
-| [nmi! - Andy Borg Collective](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-05-Andy_Borg_Collective.mp3) @ 2026, Der kleine gruene Wuerfel | electro techno | 2026/08 |
+| [nmi! - Waxcloth (Amiga Version)](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-19-Waxcloth_%28Amiga_Version%29.mp3) @ 2026, Der kleine grüne Würfel | electro | 2026/08 |
+| [nmi! - Laden Laeuft (HP Version)](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-16-Laden_Laeuft_%28HP%20Version%29.mp3) @ 2026, Der kleine grüne Würfel | chipmusic | 2026/08 |
+| [nmi! - The Cat](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-12-The_Cat.mp3) @ 2026, Der kleine grüne Würfel | electro | 2026/08 |
+| [nmi! - Stand Punkt+](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-09-Stand_Punk%2B.mp3) @ 2026, Der kleine grüne Würfel | industrial | 2026/08 |
+| [nmi! - Waxcloth (Ace Ed Version)](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-07-Waxcloth_%28Ace_Ed_Version%29.mp3) @ 2026, Der kleine grüne Würfel | electro techno | 2026/08 |
+| [nmi! - Andy Borg Collective](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-05-Andy_Borg_Collective.mp3) @ 2026, Der kleine grüne Würfel | electro techno | 2026/08 |
 | [SimonZer0 - 00](https://archive.org/download/0a_20260814/02%2000.mp3) @ 2010, Witch House Music Vault | breakbeat | 2026/08 |
 | [SimonZer0 - 00a](https://archive.org/download/0a_20260814/00a.mp3) @ 2011, Witch House Music Vault | breakbeat | 2026/08 |
 | [SimonZer0 - Arcanumb-Imperator](https://archive.org/download/tactaf-2013/08%20-%20Arcanumb-Imperator.mp3) @ 2013, Dawn of Darkness | industrial | 2026/08 |
@@ -269,17 +317,17 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [My Own Cuboc Stone - Perseid 1](https://archive.org/download/MOCS-Les_Murmures_intemporels/06-Perseid_1.flac) @ 2026, Murmure Intemporel | dark ambient | 2026/05 |
 | [Iliaque - Perséides](https://archive.org/download/enrmp560_iliaque_-_coruscant/07_iliaque_-_perseides.mp3) @ 2026, Enough Records | electronic | 2026/05 |
 | [Hideyoshi.V94 - Giant Monkey’s Paw](https://archive.org/download/nws.bpm0210/09%20Giant%20Monkey_s%20Paw.mp3) @ 2026, No Problema Tapes | electronic | 2026/04 |
-| [New Delhi FM - Exit Peacemaker](https://archive.org/download/Wuerfel07-NewDelhiFm-RowBy/Wuerfel07-NewDelhiFm-02_exit_peacemaker.mp3) @ 2008, Der kleine gruene Wuerfel | dub techno | 2026/04 |
+| [New Delhi FM - Exit Peacemaker](https://archive.org/download/Wuerfel07-NewDelhiFm-RowBy/Wuerfel07-NewDelhiFm-02_exit_peacemaker.mp3) @ 2008, Der kleine grüne Würfel | dub techno | 2026/04 |
 | [FloatingMind - Quiet Tension](https://archive.org/download/monoKraK314_FloatingMind_Extra_Life/%28monoKraK314%29%20FloatingMind_Quiet_Tension.flac) @ 2026, monoKraK | ambient | 2026/04 |
 | [FloatingMind - Sur Nuage](https://archive.org/download/monoKraK314_FloatingMind_Extra_Life/%28monoKraK314%29%20FloatingMind_Sur_Nuage.flac) @ 2026, monoKraK | ambient | 2026/04 |
 | [Zark - 17.2](https://archive.org/download/z17-zark-17/%28Z17%29%2002.%20Zark%20-%2017.2_17.flac) @ 2026, Zarkon Records | techno | 2026/04 |
 | [Flugazi - Party Promo B1 ( bonus)](https://archive.org/download/corpse-pig-repugnant-cannibal-gastrointestinal-candidiasis-corpse-pig-repugnant-/Corpse%20Pig-%20Repugnant%20Cannibal-%20Gastrointestinal%20Candidiasis%20-%20Corpse%20pig-%20Repugnant%20cannibal-%20GxCx%203%20way%20split%20-%20Pig%20party.zip/Porno%20primo%20-%20Corpse%20pig-%20Repugnant%20cannibal-%20GxCx%203%20way%20split%20-%20Pig%20party%20-%2005%20Party%20Promo%20B1%20%28%20bonus%29.mp3) @ 2024, Bipolar Media | techno, dance | 2026/04 |
 | [Fascinating Earthbound Objects - Now I Sleep](https://archive.org/download/fascinating-earthbound-objects-now-i-sleep/Fascinating_Earthbound_Objects-Now_I_Sleep.flac) @ 2026, Noisy Vagabond | ambient, soundscape, jazz | 2026/04 |
 | [Fascinating Earthbound Objects - Again](https://archive.org/download/fascinating-earthbound-objects-now-i-sleep/Fascianting_Earthbound_Objects-Again.flac) @ 2026, Noisy Vagabond | electronic, dub, jazz | 2026/04 |
-| [Six Umbrellas - Arrival](https://archive.org/download/Wuerfel43-SixUmbrellas-Back_to_Work/Wuerfel43-Six_Umbrellas-02-Arrival.mp3) @ 2026, Der kleine gruene Wuerfel | electronic, techno | 2026/04 |
-| [Six Umbrellas - Back To Work](https://archive.org/download/Wuerfel43-SixUmbrellas-Back_to_Work/Wuerfel43-Six_Umbrellas-03-Back_To_Work.mp3) @ 2026, Der kleine gruene Wuerfel | electronic, electro house | 2026/04 |
-| [Six Umbrellas - Dumpling Euphoria](https://archive.org/download/Wuerfel43-SixUmbrellas-Back_to_Work/Wuerfel43-Six_Umbrellas-04-Dumpling_Euphoria.mp3) @ 2026, Der kleine gruene Wuerfel | electronic | 2026/04 |
-| [Six Umbrellas - Gin Tonic](https://archive.org/download/Wuerfel43-SixUmbrellas-Back_to_Work/Wuerfel43-Six_Umbrellas-07-Gin_Tonic.mp3) @ 2026, Der kleine gruene Wuerfel | electronic | 2026/04 |
+| [Six Umbrellas - Arrival](https://archive.org/download/Wuerfel43-SixUmbrellas-Back_to_Work/Wuerfel43-Six_Umbrellas-02-Arrival.mp3) @ 2026, Der kleine grüne Würfel | electronic, techno | 2026/04 |
+| [Six Umbrellas - Back To Work](https://archive.org/download/Wuerfel43-SixUmbrellas-Back_to_Work/Wuerfel43-Six_Umbrellas-03-Back_To_Work.mp3) @ 2026, Der kleine grüne Würfel | electronic, electro house | 2026/04 |
+| [Six Umbrellas - Dumpling Euphoria](https://archive.org/download/Wuerfel43-SixUmbrellas-Back_to_Work/Wuerfel43-Six_Umbrellas-04-Dumpling_Euphoria.mp3) @ 2026, Der kleine grüne Würfel | electronic | 2026/04 |
+| [Six Umbrellas - Gin Tonic](https://archive.org/download/Wuerfel43-SixUmbrellas-Back_to_Work/Wuerfel43-Six_Umbrellas-07-Gin_Tonic.mp3) @ 2026, Der kleine grüne Würfel | electronic | 2026/04 |
 | [WDX - Earth B](https://archive.org/download/mhrk487/WDX%20-%20Gramophonelemental%20-%2007%20Earth%20B.mp3) @ 2026, Mahorka | downtempo, electroacoustic | 2026/04 |
 | [WDX - Wood A](https://archive.org/download/mhrk487/WDX%20-%20Gramophonelemental%20-%2001%20Wood%20A.mp3) @ 2026, Mahorka | downtempo, electroacoustic | 2026/04 |
 | [My Own Cubic Stone - 400ème improvisation pour un Pedal Board](https://archive.org/download/va-the-400th-murmur/43%20-%20MY%20OWN%20CUBIC%20STONE%20-%20400e%CC%80me%20improvisation%20pour%20un%20Pedal%20Board%20%28France%29.mp3) @ 2021, Murmure Intemporel | ambient, soundscape | 2026/04 |
@@ -1234,9 +1282,9 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [scav - The Second II](https://archive.org/download/mhrk387/scav%20-%20The%20Second%20-%2002%20The%20Second%20II.mp3) @ 2024, Mahorka | ambient | 2024/04 |
 | [Floating Mind - Les Profondeurs](https://archive.org/download/monoKraK288-FloatingMind-WavesOfDeep/%28monoKraK288%29%20FloatingMind_Les_Profondeurs.flac) @ 2024, monoKraK | ambient techno | 2024/04 |
 | [Floating Mind - Dark Generatrix](https://archive.org/download/monoKraK289_FloatingMind-Ballade_Dimensionnelle/%28monoKraK289%29%20FloatingMind_Dark_Generatrix.flac) @ 2024, monoKraK | ambient techno | 2024/04 |
-| [Six Umbrellas - Pain Here Pain There](https://archive.org/download/Wuerfel42-SixUmbrellas-Metropolis/Wuerfel42-Six_Umbrellas-04-Pain_Here_Pain_There.mp3) @ 2024, Der kleine gruene Wuerfel | electro techno | 2024/04 |
-| [Six Umbrellas - Departure](https://archive.org/download/Wuerfel42-SixUmbrellas-Metropolis/Wuerfel42-Six_Umbrellas-02-Departure.mp3) @ 2024, Der kleine gruene Wuerfel | electro techno | 2024/04 |
-| [Six Umbrellas - Metropolis](https://archive.org/download/Wuerfel42-SixUmbrellas-Metropolis/Wuerfel42-Six_Umbrellas-05-Metropolis.mp3) @ 2024, Der kleine gruene Wuerfel | techno | 2024/04 |
+| [Six Umbrellas - Pain Here Pain There](https://archive.org/download/Wuerfel42-SixUmbrellas-Metropolis/Wuerfel42-Six_Umbrellas-04-Pain_Here_Pain_There.mp3) @ 2024, Der kleine grüne Würfel | electro techno | 2024/04 |
+| [Six Umbrellas - Departure](https://archive.org/download/Wuerfel42-SixUmbrellas-Metropolis/Wuerfel42-Six_Umbrellas-02-Departure.mp3) @ 2024, Der kleine grüne Würfel | electro techno | 2024/04 |
+| [Six Umbrellas - Metropolis](https://archive.org/download/Wuerfel42-SixUmbrellas-Metropolis/Wuerfel42-Six_Umbrellas-05-Metropolis.mp3) @ 2024, Der kleine grüne Würfel | techno | 2024/04 |
 | [Sascha Müller - Cryptocons](https://archive.org/download/cuts004-sascha-muller-cryptocons/%28cuts004%29%2001.%20Sascha%20M%C3%BCller%20-%20Cryptocons.flac) @ 2024, proper cuts recordings | hard techno | 2024/04 |
 | [Diego Pastor - Structure 3](https://archive.org/download/CODA009_DiegoPastor_StructureEP/03Structure3_coda009.mp3) @ 2010, Coda Netlabel | minimal techno | 2024/04 |
 | [D3VI7 - All-Time](https://archive.org/download/p115-the-d3vi7-budget-acid-ep/%28P115%29%2002.%20THE%20D3VI7%20-%20All-Time_Budget%20Acid%20EP.flac) @ 2024, Psychocandies | acid techno | 2024/04 |
@@ -1438,7 +1486,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Christoph Schindling - Polarizing](https://archive.org/download/Se025-PolarAviationChristophSchindling-CollaborationEp/05-ChristophSchindling-Polarizing.mp3) @ 2011, [Stato Elettrico](https://archive.org/details/statoelettrico) | electronic, idm, glitch | 2024/02 |
 | [ニコニ･コモンズ/【重音テト】Last mission(n)【inst】](https://archive.org/download/natural-discography/%E3%83%8B%E3%82%B3%E3%83%8B%EF%BD%A5%E3%82%B3%E3%83%A2%E3%83%B3%E3%82%BA/%E3%80%90%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88%E3%80%91Last%20mission%28n%29%E3%80%90inst%E3%80%91.mp3) @ 2013, Discography Archive | alternative rock | 2024/02 |
 | [Just Plain Ant - Stumble](https://archive.org/download/netBloc_Vol_24_tiuqottigeloot-4412/Just_Plain_Ant_-_05_-_Stumble.mp3) @ 2009, Free Music Archive | triphop, funk | 2024/02 |
-| [Lilac Complex - Forgiveness](https://archive.org/download/Wuerfel40-LilacComplex-Tracks_Fit_For/Wuerfel40-LilacComplex-04_Forgiveness.mp3) @ 2023, Der kleine gruene Wuerfel | breakbeat | 2024/02 |
+| [Lilac Complex - Forgiveness](https://archive.org/download/Wuerfel40-LilacComplex-Tracks_Fit_For/Wuerfel40-LilacComplex-04_Forgiveness.mp3) @ 2023, Der kleine grüne Würfel | breakbeat | 2024/02 |
 | [Lluvia Ácida - Esta es mi casa](https://archive.org/download/pn223/pn223_23_lluvia-acida_esta-es-mi-casa.mp3) @ 2023, Pueblo Nuevo | ambient | 2024/02 |
 | [de:con - poserrockrevival 1997](https://archive.org/download/konkord013/KONKORD013_04_-_decon_-_poserrockrevival_1997.mp3) @ 2006, Konkord | techno | 2024/02 |
 | [GOZNE - Mar de Los Sargazos](https://archive.org/download/epa102/epa102-01-GOZNE-Mar_de_Los_Sargazos.mp3) @ 2023, EPA Sonidos | electronica | 2024/02 |
@@ -1619,7 +1667,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Nitrogene - Temple Of Doom](https://archive.org/download/p106-nitrogene-no-anger-ep/%28P106%29%2002.%20Nitrogene%20-%20Temple%20Of%20Doom_No%20Anger%20EP.flac) @ 2023, Psychocandies | acid techno | 2023/09 |
 | [Dsum - Temptation](https://archive.org/download/MNF045_Cyanea--Strepto_Sonaris/05_Dsum_-_Temptation.mp3) @ 2023, [Monofonicos](https://monofonicos.net/) | electronic, acid techno | 2023/09 |
 | [Dsum - Channels](https://archive.org/download/MNF045_Cyanea--Strepto_Sonaris/04_Dsum_-_Channels.mp3) @ 2023, Monofonicos | dub techno, minimal techno | 2023/09 |
-| [Drehkommando - Das muss gefeiert werden](https://archive.org/download/Drehkmd23-MuelheimerNacht/Drehkommando-03_Das_muss_gefeiert_werden.mp3) @ 2023, Der kleine gruene Wuerfel | minimal techno | 2023/09 |
+| [Drehkommando - Das muss gefeiert werden](https://archive.org/download/Drehkmd23-MuelheimerNacht/Drehkommando-03_Das_muss_gefeiert_werden.mp3) @ 2023, Der kleine grüne Würfel | minimal techno | 2023/09 |
 | [Cognition Delay - Carry Me To Consciousness](https://archive.org/download/mhrk354/Cognition%20Delay%20-%20Mostly%20Dreaming%20-%2009%20Carry%20Me%20To%20Consciousness.mp3) @ 2023, Mahorka | ambient, idm, glitch, electronica | 2023/09 |
 | [BeLOey - My Metro](https://archive.org/download/nws.bpm0140/04%20My%20Metro.mp3) @ 2016, Cuntroll | electro pop | 2023/09 |
 | [Alex Mason - Fourth Dimension](https://archive.org/download/HAZE394_201703/03.mp3) @ 2017, HAZE Netlabel | ambient | 2023/09 |
@@ -1650,10 +1698,10 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Floating Mind - Decollage En Douceur](https://archive.org/download/monoKraK279-floating-mind-Infini_EP/%28monoKraK279%29%20FloatingMind_Decollage_En_Douceur.wav) @ 2023, monoKraK | ambient techno | 2023/08 |
 | [Floating Mind - CrystaLuv](https://archive.org/download/monoKraK278_FloatingMind_Liquido_EP/%28monoKraK278%29%20FloatingMind%20CrystaLuv.wav) @ 2023, monoKraK | ambient techno | 2023/08 |
 | [Fedaden - Dirty Kid (Sale Gosse Remix)](https://archive.org/download/Delocalized-6823/Fedaden_-_02_-_Dirty_Kid_Sale_Gosse_Remix.mp3) @ 2005, [eDogm](http://www.edogm.net/) | acid jazz, triphop | 2023/08 |
-| [FC Stoffel - Der Frieden](https://archive.org/download/Wuerfel39-FC_Stoffel-Der_Frieden/Wuerfel39-FC_Stoffel-Der_Frieden.mp3) @ 2023, Der kleine gruene Wuerfel | songwriter | 2023/08 |
+| [FC Stoffel - Der Frieden](https://archive.org/download/Wuerfel39-FC_Stoffel-Der_Frieden/Wuerfel39-FC_Stoffel-Der_Frieden.mp3) @ 2023, Der kleine grüne Würfel | songwriter | 2023/08 |
 | [Fabio Keiner & Ryo Utasato - Day Three](https://archive.org/download/eg0_259/03%20Day%20Three.flac) @ 2023, Eg0cide Productions | dark ambient | 2023/08 |
 | [Fabio Keiner & Ryo Utasato - Day Four](https://archive.org/download/eg0_259/04%20Day%20Four.flac) @ 2023, Eg0cide Productions | dark ambient | 2023/08 |
-| [Dominik Vogel - Strange Loop](https://archive.org/download/Wuerfel38-DominikVogel-A_strange_loop/Wuerfel38-DominikVogel-03_Strange_Loop.mp3) @ 2023, Der kleine gruene Wuerfel | electronic, downtempo | 2023/08 |
+| [Dominik Vogel - Strange Loop](https://archive.org/download/Wuerfel38-DominikVogel-A_strange_loop/Wuerfel38-DominikVogel-03_Strange_Loop.mp3) @ 2023, Der kleine grüne Würfel | electronic, downtempo | 2023/08 |
 | [Dhavali Giri - (U can't be more mini) Tounekti](https://archive.org/download/dhavali-giri-barycentre/Dhavali%20Giri%20-%20Live%20%40%20KRAAK%20Festival%202022%20-%2002%20%28U%20can%27t%20be%20more%20mini%29%20Tounekti.wav) @ 2022, Echotope | electronica | 2023/08 |
 | [Detached - V51](https://archive.org/download/VariousArtists-NoisybeatSelectionVol.2noisybeat001/Detached-V51Www.noisybeat.com.mp3) @ 2008, [Noisybeat [Net]Label](https://archive.org/details/noisybeat) | dub techno | 2023/08 |
 | [Der Rächer - Hard Sync](https://archive.org/download/fressen014-sol-1-der-racher/%28Fressen014%29%2003.%20Sol%201%20-%20Hard%20Sync_Der%20R%C3%A4cher.flac) @ 2023, Fresscode Records | techno | 2023/08 |
@@ -1962,7 +2010,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [July in January & Waldgrenze - Turbid Waters, Dormant Streams (live at Noiseroom)](https://archive.org/download/mhrk331/01%20July%20in%20January%20%2B%20Waldgrenze%20-%20Turbid%20Waters%2C%20Dormant%20Streams%20-%20Turbid%20Waters%2C%20Dormant%20Streams%20%28live%20at%20Noiseroom%29.mp3) @ 2022, Mahorka | drone ambient | 2023/03 |
 | [Grosso Gadgetto - Come with me](https://archive.org/download/mhrk323/Grosso%20Gadgetto%20-%20Come%20with%20me%20-%2005%20Come%20with%20me.mp3) @ 2022, Mahorka | electronica | 2023/03 |
 | [Francisco Pinto - Colémbolo](https://archive.org/download/pn213/pn213_08_Fco-Pinto_Colembolo.mp3) @ 2022, Pueblo Nuevo | electro | 2023/03 |
-| [For Example John - Bambule](https://archive.org/download/Wuerfel34-ForExJohn-Johnnyverse/Wuerfel34-4XJohn-01_Bambule.mp3) @ 2022, [Der kleine gruene Wuerfel](https://archive.org/details/derkleinegruenewuerfel) | electroclash, electro | 2023/03 |
+| [For Example John - Bambule](https://archive.org/download/Wuerfel34-ForExJohn-Johnnyverse/Wuerfel34-4XJohn-01_Bambule.mp3) @ 2022, [Der kleine grüne Würfel](https://archive.org/details/derkleinegruenewuerfel) | electroclash, electro | 2023/03 |
 | [Floating Mind - Atmosferica](https://archive.org/download/monoKraK269-FloatingMind-Douces_Nuances/%28monoKraK269%29%20FloatingMind_Atmosferica.wav) @ 2022, monoKraK | ambient techno, deep house | 2023/03 |
 | [Floating Mind - Air Magic](https://archive.org/download/monoKraK269-FloatingMind-Douces_Nuances/%28monoKraK269%29%20FloatingMind_Air_Magic.wav) @ 2022, monoKraK | ambient techno, downtempo | 2023/03 |
 | [DJ歳納京子 - ﾏヵﾅ](https://archive.org/download/lf194mp3/08.%20DJ%E6%AD%B3%E7%B4%8D%E4%BA%AC%E5%AD%90%20-%20%EF%BE%8F%E3%83%B5%EF%BE%85.mp3) @ 2022, Lost Frog Productions | mashcore | 2023/03 |
@@ -2314,7 +2362,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Gypsy - Holding Up The World](https://archive.org/download/HoldingUpTheWorld/Holding%20Up%20The%20World.mp3) @ 2018, Rodent Tapes | downtempo | 2019/04 |
 | [Gypsy - Holding Up The World](https://archive.org/download/HoldingUpTheWorld/Holding%20Up%20The%20World.mp3) @ 2018, [Rodent Tapes](https://archive.org/details/rodenttapesbackstage) | world, asia dub, electronic | 2019/04 |
 | [Ghost Radio - zz 27 Twentysix](https://archive.org/download/phoke116/phoke116-_-27-_-Ghost_Radio-_-zz_27_Twentysix.mp3) @ 2016, Phonocake | downtempo | 2019/04 |
-| [Erich Schall - Angst vor dem Zugfahren](https://archive.org/download/Wuerfel24-ErichSchall-Gewichtheben/Wuerfel24-ErichSchall-02-Angst_vor_dem_Zugfahren.mp3) @ 2018, Der kleine gruene Wuerfel | techno | 2019/04 |
+| [Erich Schall - Angst vor dem Zugfahren](https://archive.org/download/Wuerfel24-ErichSchall-Gewichtheben/Wuerfel24-ErichSchall-02-Angst_vor_dem_Zugfahren.mp3) @ 2018, Der kleine grüne Würfel | techno | 2019/04 |
 | [Eko Fisk - The Infiltrator](https://archive.org/download/EkoFisk-Hypnagogia/03.%20Eko%20Fisk%20-%20The%20Infiltrator.mp3) @ 2018, Silent Flow | drone ambient | 2019/04 |
 | [Dub Riots - Silience is Gold](https://archive.org/download/DPH036/03_Dub_Riots_-%20_Silience_is_Gold.mp3) @ 2018, [Dubophonic Records](http://www.dubophonic.com/) | dub, reggae | 2019/04 |
 | [Dredillah - Hyper Machine](https://archive.org/download/shre024/02-%20Dredillah%20--%20Hyper%20Machine.mp3) @ 2018, [Shrammaka Recordings](https://shrammaka.wordpress.com/) | drum'n'bass | 2019/04 |
@@ -2854,7 +2902,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Mrs Jynx - Jazzmutant](https://archive.org/download/CF027-Oxynucid_and_Mrs_Jynx-Symbiotix_EP/08MrsJynx-Jazzmutant.mp3) @ 2009, The Centrifuge | melodic electronic | 2010/05 |
 | [Post Mortem Photographs - Mouvement 2](https://archive.org/download/postmortemphotographs/MDB03_03_Post_Mortem_Photographs_Mouvement_2.mp3) @ 2009, La Manufacture De Bruit | dark ambient | 2010/05 |
 | [Happy Elf - Plane planet](https://archive.org/download/WM079/WM079-03.mp3) @ 2008, WM Recordings | electronic, electro | 2010/05 |
-| [Das Blaue Monster - Kognition](https://archive.org/download/Wuerfel09-DasBlaueMonster-WannWennNichtHier/Wuerfel09-DasBlaueMonster-03_Kognition.flac) @ 2009, Der kleine gruene Wuerfel | progressive techno | 2010/05 |
+| [Das Blaue Monster - Kognition](https://archive.org/download/Wuerfel09-DasBlaueMonster-WannWennNichtHier/Wuerfel09-DasBlaueMonster-03_Kognition.flac) @ 2009, Der kleine grüne Würfel | progressive techno | 2010/05 |
 | [Henrik José - Pinpointing The Problem](https://archive.org/download/nws218/05PinpointingTheProblem.mp3) @ 2010, 23 Seconds Netlabel | dream pop | 2010/04 |
 | [Spenza - Gob](http://media.sonicsquirrel.net/crazy_language/cl007/15_spenza_-_gob.mp3) @ 2007, Crazy Language | electronic, idm | 2010/04 |
 | [Jenifer Avila - llegara](https://archive.org/download/enrmp196_jenifer_avila_-_demo__1/08_jenifer_avila_-_llegara.mp3) @ 2009, Enough Records | alternative pop | 2010/04 |
