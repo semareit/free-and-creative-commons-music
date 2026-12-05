@@ -220,7 +220,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Terrapin - Nocturnal Length](https://archive.org/download/nws.bpm0219/03%20Nocturnal%20Length.mp3) @ 2022, Glitchpulse Records | drum and bass, electronic | 2026/07 |
 | [Labmig - Remove All Humans From Earth - Who Will Believe In God](https://archive.org/download/nws.bpm0219/04%20Remove%20All%20Humans%20From%20Earth%20-%20Who%20Will%20Believe%20In%20God.mp3) @ 2012, blindesmotive | drum and bass | 2026/07 |
 | [Inastella Noiz - Winter](https://archive.org/download/nws.bpm0219/05%20Winter.mp3) @ 2025, Subbass Netlabel | drum and bass | 2026/07 |
-| [Terrapin - Nocturnal Length](https://archive.org/download/nws.bpm0219/03%20Nocturnal%20Length.mp3) @ 2022, Glitchpulse Records | drum and bass | 2026/07 |
 | [Freddy Martin Orchestra - Mademoiselle](https://archive.org/download/FreddyMartinCollection1932-1935StandardLabels/Mademoiselle1934FreddyMartinOrchestra.mp3) @ 1934, Columbia Recordings | jazz, swing | 2026/07 |
 | [Freddy Martin Orchestra - Love Passes By](https://archive.org/download/FreddyMartinCollection1932-1935StandardLabels/LovePassesBy1935FreddyMartinOrchestra.mp3) @ 1935, Columbia Recordings | jazz, swing | 2026/07 |
 | [Freddy Martin Orchestra - Lights Out](https://archive.org/download/FreddyMartinCollection1932-1935StandardLabels/LightsOut1935FreddyMartinOrchestra.mp3) @ 1935, Columbia Recordings | jazz, swing | 2026/07 |
@@ -255,13 +254,11 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Remote Guest List - When angels descend](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi479p_remote_guest_list-when_angels_descend.ogg) @ 2023, Kahvi Collective | electronic | 2026/06 |
 | [Dominik Vogel - untold fortune](https://archive.org/download/Wuerfel45-DominikVogel-Temple_of_the_Rubberduck/Wuerfel45-Dominik_Vogel-02-untold_fortune.mp3) @ 2026, Der kleine grüne Würfel | electronic | 2026/06 |
 | [Dominik Vogel - the song of binding](https://archive.org/download/Wuerfel45-DominikVogel-Temple_of_the_Rubberduck/Wuerfel45-Dominik_Vogel-03-the_song_of_binding.mp3) @ 2026, Der kleine grüne Würfel | electronic | 2026/06 |
-| [Sternenspringer - Fluganzug](https://mirror.dotplex.de/tonatom/media/142/flac/tonAtom.142_Sternenspringer_Antipode_03_Fluganzug.flac) @ 2021, tonAtom | progressive trance | 2026/06 |
 | [Afrodog - Africa](https://archive.org/download/SDR051/SDR051_01_Africa.flac) @ 2026, Strato Dischi | alternative rock | 2026/06 |
 | [Afrodog - SaiSaiBuBonn](https://archive.org/download/SDR051/SDR051_03_SaiSaiBuBonn.flac) @ 2026, Strato Dischi | alternative rock | 2026/06 |
 | [Sascha Müller - Metric (Original Mix)](https://archive.org/download/dfs040-sascha-muller-metric-ep/%28DFS040%29%2001.%20Sascha%20M%C3%BCller%20-%20Metric%20%28Original%20Mix%29_Metric%20EP.flac) @ 2026, Dancefloor Socialism | acid techno | 2026/06 |
 | [Big Blood - Weird Road pt. II](https://archive.org/download/nws.bpm0215/01%20Weird%20Road%20pt.%20II.mp3) @ 2022, Dontrustheruin Records | alternative rock | 2026/06 |
 | [Fascinating Earthbound Objects - Abide](https://archive.org/download/transient-abide/transient%20-%20abide%20-%2005%20abide.mp3) @ 2021, Noisy Vagabond | electronic, chipmusic, 8-bit | 2026/06 |
-| [Fascinating Earthbound Objects - Powerful Place](https://archive.org/download/transient-abide/transient%20-%20abide%20-%2004%20powerful%20place.mp3) @ 2021, Noisy Vagabond | electronic, chipmusic, 8-bit | 2026/06 |
 | [Fascinating Earthbound Objects - Single Card](https://archive.org/download/transient-abide/transient%20-%20abide%20-%2003%20single%20card.mp3) @ 2021, Noisy Vagabond | electronic | 2026/06 |
 | [Fascinating Earthbound Objects - Bace](https://archive.org/download/transient-abide/transient%20-%20abide%20-%2001%20bace.mp3) @ 2021, Noisy Vagabond | electronic | 2026/06 |
 | [Fascinating Earthbound Objects - Whiffle Waffle](https://archive.org/download/Eelahoo/Fascinating_Earthbound_Objects-18-Whiffle_Waffle.mp3) @ 2018, Noisy Vagabond | electronic, electro house | 2026/06 |
@@ -313,7 +310,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Door213 - Bilhete de Ida](https://archive.org/download/enrmp563_door213_-_monstros_e_sonhadores/07_door213_-_bilhete_de_ida.mp3) @ 2026, Enough Records | pop, soul | 2026/05 |
 | [user55864367882 - Darkness](https://archive.org/download/user083-user55864367882-deep-ep/%28USER083%29%2002.%20user55864367882%20-%20Darkness_Deep%20EP.flac) @ 2026, USER Records | acid techno | 2026/05 |
 | [user72467634894 - Fear](https://archive.org/download/user082-user72467634894-fear-ep/%28USER082%29%2001.%20user72467634894%20-%20Fear_Fear%20EP.flac) @ 2026, USER Records | acid techno | 2026/05 |
-| [Toni Dimitrov and Blanket Swimming - Hermetic](https://archive.org/download/mhrk492/Toni%20Dimitrov%20%2B%20Blanket%20Swimming%20-%20Hermetic%20-%2001%20Hermetic.mp3) @ 2026, Mahorka | ambient | 2026/05 |
 | [My Own Cuboc Stone - Perseid 1](https://archive.org/download/MOCS-Les_Murmures_intemporels/06-Perseid_1.flac) @ 2026, Murmure Intemporel | dark ambient | 2026/05 |
 | [Iliaque - Perséides](https://archive.org/download/enrmp560_iliaque_-_coruscant/07_iliaque_-_perseides.mp3) @ 2026, Enough Records | electronic | 2026/05 |
 | [Hideyoshi.V94 - Giant Monkey’s Paw](https://archive.org/download/nws.bpm0210/09%20Giant%20Monkey_s%20Paw.mp3) @ 2026, No Problema Tapes | electronic | 2026/04 |
@@ -424,7 +420,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [M-PeX - Tempo que respira](https://archive.org/download/enrmp556_m-pex_-_dialugus/05_m-pex_-_tempo_que_respira.mp3) @ 2025, Enough Records | folktronic | 2026/02 |
 | [M-PeX - Sombras que brilham](https://archive.org/download/enrmp556_m-pex_-_dialugus/10_m-pex_-_sombras_que_brilham.mp3) @ 2025, Enough Records | folktronic | 2026/02 |
 | [M-PeX - Silêncio navegável](https://archive.org/download/enrmp556_m-pex_-_dialugus/11_m-pex_-_silencio_navegavel.mp3) @ 2025, Enough Records | folktronic | 2026/02 |
-| [FloatingMind - Le Pouvoir Femme (Sascha Müller Remix)](https://archive.org/download/monokrak311_saschamuller_tunnel-ep/%28monoKraK311%29%20FloatingMind%20-%5BAmbient%5D%28:/cebccbde63ca4a89ab4fbbc6f5b34c7c%29%20Le%20Pouvoir%20Femme%20%28Sascha%20Mu%CC%88ller%20Remix%29.flac "https://archive.org/download/monokrak311_saschamuller_tunnel-ep/%28monoKraK311%29%20FloatingMind%20-%5BAmbient%5D&#40;:/cebccbde63ca4a89ab4fbbc6f5b34c7c&#41;%20Le%20Pouvoir%20Femme%20%28Sascha%20Mu%CC%88ller%20Remix%29.flac") @ 2026, monoKraK | techno | 2026/02 |
+| [FloatingMind - Le Pouvoir Femme (Sascha Müller Remix)](https://archive.org/download/monokrak311_saschamuller_tunnel-ep/%28monoKraK311%29%20FloatingMind%20-%5BAmbient%5D%28:/cebccbde63ca4a89ab4fbbc6f5b34c7c%29%20Le%20Pouvoir%20Femme%20%28Sascha%20Mu%CC%88ller%20Remix%29.flac) @ 2026, monoKraK | techno | 2026/02 |
 | [Raja Kirik - Tangis Bumi](https://archive.org/download/yesno118/04.%20Tangis%20Bumi.mp3) @ 2026, Yes No Wave Music | tribal, experimental | 2026/02 |
 | [Trollhead - Deadlinez](https://archive.org/download/enrcmp14_-_enough_dubs_2/13_trollhead_-_deadlinez.mp3) @ 2010, Enough Records | dubstep | 2026/02 |
 | [Wahn - Call of the Beacon](https://archive.org/download/mhrk481/Wahn%20-%20Echo%20Mist%20Light%20-%2001%20Call%20of%20the%20Beacon.mp3) @ 2026, Mahorka | downtempo | 2026/02 |
@@ -548,7 +544,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [The Easton Ellises - Dance it, Dance all (Funkt Remix)](https://archive.org/download/enrmp311_the_easton_ellises_-_dance_it__dance_all/11_the_easton_ellises_-_dance_it__dance_all__funkt_remix_.mp3) @ 2012, Enough Records | dubstep | 2025/10 |
 | [The Easton Ellises - Dance it, Dance all (Mattanoll Remix)](https://archive.org/download/enrmp311_the_easton_ellises_-_dance_it__dance_all/12_the_easton_ellises_-_dance_it__dance_all__mattanoll_remix_.mp3) @ 2012, Enough Records | electrowave | 2025/10 |
 | [FloatingMind - Un Voyage Nommé Psyché](https://archive.org/download/mono-kra-k-307-FloatingMind_Elipse_01/%28monoKraK307%29%20Floating%20Mind%20%22Un%20Voyage%20Nomme%CC%81%20Psyche%CC%81%22.flac) @ 2025, monoKraK | ambient techno | 2025/10 |
-| [FloatingMind - Un Voyage Nommé Psyché](https://archive.org/download/mono-kra-k-307-FloatingMind_Elipse_01/%28monoKraK307%29%20Floating%20Mind%20%22Un%20Voyage%20Nomme%CC%81%20Psyche%CC%81%22.flac) @ 2025, monoKraK | ambient techno | 2025/10 |
 | [FloatingMind - Paloma Trees](https://archive.org/download/mono-kra-k-307-FloatingMind_Elipse_01/%28monoKraK307%29%20Floating%20Mind%20%22Paloma%20Trees%22.flac) @ 2025, monoKraK | ambient techno | 2025/10 |
 | [Fascinating Earthbound Objects - Don't Panic](https://archive.org/download/dont_panic_FEO/fascinating_earthbound_objects-40-don_t_panic.mp3) @ 2020, Noisy Vagabond | electronic, trance | 2025/10 |
 | [Fascinating Earthbound Objects - Chicadee](https://archive.org/download/dont_panic_FEO/fascinating_earthbound_objects-17-chicadee.mp3) @ 2020, Noisy Vagabond | electronic, trance | 2025/10 |
@@ -604,7 +599,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Kris Cadwell - Tribute to Adventure Time](https://archive.org/download/nws.bpm0191/11%20Tribute%20to%20Adventure%20Time.mp3) @ 2013, Glitchpulse Records | electronic, idm | 2025/09 |
 | [user12400003580 - The B Master](https://archive.org/download/user069-user12400003580-eternity-ep/%28USER069%29%2002.%20user12400003580%20-%20The%20B%20Master_Eternity%20EP.flac) @ 2025, USER Records | techno | 2025/09 |
 | [FloatingMind - Hors Sol](https://archive.org/download/monoKraK305_FloatingMind-Magenta/%28monoKraK305%29%20FloatingMind_Hors_Sol.flac) @ 2025, monoKraK | ambient techno | 2025/09 |
-| [Rani Jambak - Joget Sumatera](https://archive.org/download/yesno114/3.%20Joget%20Sumatera.mp3) @ 2025, Yes No Wave Music | tribal | 2025/09 |
 | [FloatingMind - For Gaza](https://archive.org/download/monoKraK304-FloatingMind_Vert_Lenteur/%28monoKrak304%29%20FloatingMind_For_Gaza.flac) @ 2025, monoKraK | ambient techno | 2025/09 |
 | [666L17C#88817C# - Alien Dancers](https://archive.org/download/MNMN289/12.%20ALIEN%20DANCERS.flac) @ 2014, Monumental Netlabel | progressive techno | 2025/08 |
 | [Nox - My calculation failed](http://www.schmob.de/releases/schmob26/schmob-26_2_nox-my_calculation_failed-320.mp3) @ 2025, Schmob | techno | 2025/08 |
@@ -713,7 +707,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [505 - Once](https://archive.org/download/enrmp368_505_-_relix__1996-2013_/22_505_-_once.mp3) @ 2015, Enough Records | chiptune | 2025/08 |
 | [505 - Tell Me](https://archive.org/download/enrmp368_505_-_relix__1996-2013_/33_505_-_tell_me.mp3) @ 2015, Enough Records | chiptune | 2025/08 |
 | [Swamp Donkey - Spewing Germs Into The Future](https://archive.org/download/music-for-the-22nd.-century/01%20-%20Spewing%20Germs%20Into%20The%20Future.mp3) @ 2025, Rodent Tapes | ambient | 2025/08 |
-| [Swamp Donkey - Faraway (Is All It's Meant To Be)](https://archive.org/download/re-imagined_202507/04%20-%20Faraway%20%28Is%20All%20It%27s%20Meant%20To%20Be%29.mp3) @ 2025, Rodent Tapes | downtempo | 2025/08 |
 | [Swamp Donkey - She Ate The Stars and Swallowed The Earth](https://archive.org/download/conquered-realms-and-explored-unknown-lands/08%20-%20She%20Ate%20The%20Stars%20and%20Swallowed%20The%20Earth.mp3) @ 2025, Rodent Tapes | downtempo | 2025/08 |
 | [Wahn + Pandacetamol - No Tresspasing](https://archive.org/download/mhrk452/10%20Wahn%20%2B%20Pandacetamol%20-%20No%20Tresspasing.mp3) @ 2025, Mahorka | electronic | 2025/08 |
 | [Wahn - The Black Tide](https://archive.org/download/mhrk439/Wahn%20-%20Black%20Sea%20-%2004%20The%20Black%20Tide.mp3) @ 2025, Mahorka | downtempo | 2025/08 |
@@ -804,9 +797,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Artificial Disruption - Good Luck](https://archive.org/download/artificial-disruption/Artificial%20Disruption%20-%20uo%E1%B4%89%CA%87dn%C9%B9s%E1%B4%89%E1%97%A1%20%CA%85%C9%90%E1%B4%89%C9%94%E1%B4%89%E2%85%8E%E1%B4%89%CA%87%C9%B9%E2%88%80%20-%2001%20Good%20Luck.flac) @ 2025, Le Colibri Nécrophile | chipmusic, 8-bit, electronic | 2025/04 |
 | [.//phenethylamine - rendering valve.iii](https://archive.org/download/phenethylamine-wecantstophere/09%20-%20rendering%20valve%20iii.flac) @ 2024, The Solanaceae Artist Collective | electronic | 2025/04 |
 | [2020 - Wave Jumper](https://archive.org/download/2020-22-2020-22/%282020-22%29%2001.%202020%20-%20Wave%20Jumper_22.flac) @ 2025, 2020 Records | drone ambient, noise | 2025/04 |
-| [Rani Jambak - Parade Waktu](https://archive.org/download/yesno114/7.%20Parade%20Waktu.mp3) @ 2025, Yes No Wave Music | tribal | 2025/04 |
-| [Rani Jambak - Orang Piaman](https://archive.org/download/yesno114/2.%20Orang%20Piaman.mp3) @ 2025, Yes No Wave Music | tribal | 2025/04 |
-| [Rani Jambak - Suara Minangkabau - Dare (Extended)](https://archive.org/download/yesno114/1.%20Suara%20Minangkabau%20-%20Dare%20%28Extended%29.mp3) @ 2025, Yes No Wave Music | tribal | 2025/04 |
 | [Low Entropy - the vampire's kiss (bleed me dry mix)](https://archive.org/download/ende616-low-entropy-speedcore-experiments-from-outer-space/07%20-%20%20Low%20Entropy%20-%20the%20vampire%27s%20kiss%20%28bleed%20me%20dry%20mix%29.flac) @ 2025, ENDE Records | hardcore techno | 2025/03 |
 | [Violet And The Mutants - No Turning Back feat Psyjar](https://archive.org/download/enrmp388_violet_and_the_mutants_-_the_sinewave_rebreather/08_violet_and_the_mutants_-_no_turning_back_feat_psyjar.mp3) @ 2016, Enough Records | industrial, aggrotech | 2025/03 |
 | [Violet And The Mutants - Live This Way](https://archive.org/download/enrmp388_violet_and_the_mutants_-_the_sinewave_rebreather/02_violet_and_the_mutants_-_live_this_way.mp3) @ 2016, Enough Records | industrial, aggrotech | 2025/03 |
@@ -822,7 +812,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Mikel R. Nieto - Untitled 05](https://archive.org/download/r-archives-038/Untitled%2005.aif) @ 2012, Я – Archives | soundscape | 2025/03 |
 | [Jazzaria.com - Missing Conclusion](https://archive.org/download/missing-conclusion/missing-conclusion.flac) @ 2025, Jazzaria | electronic | 2025/03 |
 | [Hermanokiltro - Papi](https://archive.org/download/pn210/pn210_09_HK_Papi.flac) @ 2022, Pueblo Nuevo | downtempo, dub | 2025/03 |
-| [The Ścisław Dercz Experience - Perestroika In Reverse - Parts I-IV](https://archive.org/download/IP-017/IP-017-01-Parts%20I-IV.mp3) @ 2023, 1834 | electronica, soundscape | 2025/03 |
 | [Yukiga Futte Uresii - 彼の者](https://archive.org/download/SihukuII/01_Kano_Mono.flac) @ 2024, OL Oil | ambient, soundscape | 2025/03 |
 | [Yukiga Futte Uresii - 流域](https://archive.org/download/SihukuII/02_Ryuuiki.flac) @ 2024, OL Oil | ambient, soundscape | 2025/03 |
 | [Hezzel - De Puta Padre](https://archive.org/download/enrmp295_hezzel_-_perspective/16_hezzel_-_de_puta_padre.mp3) @ 2012, Enough Records | industrial, breakcore | 2025/03 |
@@ -837,8 +826,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Rani Jambak - Suara Minangkabau - Dare (Extended)](https://archive.org/download/yesno114/1.%20Suara%20Minangkabau%20-%20Dare%20%28Extended%29.mp3) @ 2025, Yes No Wave Music | tribal, world | 2025/03 |
 | [mexCalito & Utz - Paulito Callutzi (Decode Blue Remix)](https://archive.org/download/digital-diamonds-106l/%5BDigitalDiamonds106L%5D_02_mexCalito_%26_Utz_-_Paulito_Callutzi_%28Decode_Blue_Remix%29.mp3) @ 2024, Digital Diamonds | progressive trance | 2025/03 |
 | [Douglas Fugazi - Mar Espumoso](https://archive.org/download/mnf050-douglas-fugazi-mar-de-la-tranquilidad/Douglas_Fugazi-02_Mar_Espumoso.mp3) @ 2025, Monofonicos | dub techno | 2025/03 |
-| [Disorder of the Sleep - Property](https://archive.org/download/enrmp542_disorder_of_the_sleep_-_question_to_the_central_brain/04_disorder_of_the_sleep_-_property.mp3) @ 2024, Enough Records | electronic | 2025/03 |
-| [Disorder of the Sleep - Ash In the Morning](https://archive.org/download/enrmp542_disorder_of_the_sleep_-_question_to_the_central_brain/02_disorder_of_the_sleep_-_ash_in_the_morning.mp3) @ 2024, Enough Records | electronic | 2025/03 |
 | [Ernst Busch mit Chor Und Orchester - Ami, Go Home!](https://archive.org/download/78_ami-go-home_ernst-busch-hanns-eisler_gbia7034221a/Ami%20-%20go%20home%21%20-%20Ernst%20Busch%20-%20Hanns%20Eisler.flac) @ 1951, Eterna | chanson, german | 2025/03 |
 | [Explicite - Demander poliment](https://archive.org/download/pi125/pi125_15_Explicite_-_Demander_poliment.flac) @ 2025, Politiquement !ncorrect | hiphop | 2025/03 |
 | [Explicite - Parfum d'hier](https://archive.org/download/pi125/pi125_07_Explicite_-_Parfum_d_hier.flac) @ 2025, Politiquement !ncorrect | hiphop | 2025/03 |
@@ -1067,11 +1054,8 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Zé Trigueiros - Rua](https://archive.org/download/enrmp417_ze_trigueiros_-_sombra/06_ze_trigueiros_-_rua.mp3) @ 2018, Enough Records | downtempo | 2024/09 |
 | [WⱯꓥƎ - 여행의 행방](https://archive.org/download/lf235mp3/08.%20W%E2%B1%AF%EA%93%A5%C6%8E%20-%20%EC%97%AC%ED%96%89%EC%9D%98%20%ED%96%89%EB%B0%A9.mp3) @ 2024, Lost Frog Productions | breakcore, lolicore | 2024/09 |
 | [Stanley Hottek - Cvant Discovery One](https://archive.org/download/p-119-03.-stanley-hottek-cvant-discovery-three-cvant-discovery/%28P119%29%2001.%20Stanley%20Hottek%20-%20Cvant%20Discovery%20One_Cvant%20Discovery.flac) @ 2024, Psychocandies | electro techno | 2024/09 |
-| [Risssing - Morning (Wúks Remix)](https://archive.org/download/MNMN390/13.%20Morning%20%28W%C3%BAks%20Remix%29.flac) @ 2016, Monumental Netlabel | electronic | 2024/09 |
 | [Boogie Belgique - A Place To Hide (Boogie Belgique Remix)](https://archive.org/download/DWK260/Boogie_Belgique_-_16_-_Redwood_-_A_Place_To_Hide_Boogie_Belgique_Remix.flac) @ 2014, Dusted Wax Kingdom | electroswing, triphop | 2024/09 |
 | [PNFA - Polybean](https://archive.org/download/art.028_polybean/art028_1_PNFA_-_polybean_vbr.mp3) @ 2009, Arteqcue | dub techno, deep house | 2024/09 |
-| [François-Emmanuel Fodéré - Albanian Waves](https://archive.org/download/earsheltering117/Francois-Emmanuel_Fodere_-_Albanian_Waves.flac) @ 2024, Eearsheltering | fieldrecording | 2024/09 |
-| [I Neurologici - Pezzo Di Torta](https://archive.org/download/SDR050/SDR050_07_PezzoDiTorta.flac) @ 2024, Strato Dischi | dub | 2024/09 |
 | [I Neurologici - Senza Memori](https://archive.org/download/SDR050/SDR050_06_SenzaMemori.flac) @ 2024, Strato Dischi | dub | 2024/09 |
 | [Hypnos - Summit (Dungeon Rework)](https://archive.org/download/mhrk400b/09%20Hypnos%20-%20Summit%20%28Dungeon%20Rework%29.mp3) @ 2024, Mahorka | electronic, industrial | 2024/09 |
 | [Eisenlager - Native Processing](https://archive.org/download/nws.bpm0174/07%20Native%20Processing.mp3) @ 2019, Petroglyph | electronic | 2024/09 |
@@ -1108,7 +1092,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Laptop Hooligans - Cigarette Lighter Boat Interlude](https://archive.org/download/LaptopHooligansPsychedelicErotica/17.CigaretteLighterBoatInterlude..mp3) @ 2013, Laptop Hooligans | triphop, dub | 2024/09 |
 | [Brainquake - Spiral](https://archive.org/download/mhrk400b/19%20Brainquake%20-%20Spiral.mp3) @ 2024, Mahorka | electronic | 2024/09 |
 | [Jon Shuemaker - Starlight](https://archive.org/download/mhrk400b/16%20Jon%20Shuemaker%20-%20Starlight.mp3) @ 2024, Mahorka | electronic, ambient | 2024/09 |
-| [Infecticide - Mourir c'est nul](https://archive.org/download/Chansons_Tristes-15880/Infecticide_-_12_-_Mourir_cest_nul.mp3) @ 2014, Da ! Heard It Records | industrial, ebm | 2024/09 |
 | [Infecticide - Prudentia prudentium](https://archive.org/download/Chansons_Tristes-15880/Infecticide_-_10_-_Prudentia_prudentium.mp3) @ 2014, Da ! Heard It Records | industrial, ebm | 2024/09 |
 | [Boogie Belgique - Monstro](https://archive.org/download/DWK260/Boogie_Belgique_-_11_-_Monstro.flac) @ 2014, Dusted Wax Kingdom | electroswing, nujazz, jazz house | 2024/09 |
 | [Boogie Belgique - Remember](https://archive.org/download/DWK260/Boogie_Belgique_-_09_-_Remember.flac) @ 2014, Dusted Wax Kingdom | triphop, electroswing | 2024/09 |
@@ -1142,9 +1125,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Falling Down Escalators & Carl Brown - Sandwoast](https://archive.org/download/amen-tal/04%20Sandwoast.flac) @ 2007, Kill Your Own Archive | breakcore, jungle | 2024/08 |
 | [I Neurologici - Pezzo Di Torta](https://archive.org/download/SDR050/SDR050_07_PezzoDiTorta.flac) @ 2024, Strato Dischi | dub | 2024/08 |
 | [Carl Brown - Ring](https://archive.org/download/amen-talist-round-1/08%20Ring.flac) @ 2009, Kill Your Own Archive | drum'n'bass | 2024/08 |
-| [279 - Day, Who Is Eternal](https://archive.org/download/gv425/279%20-%20In%20Love%20-%2005%20Day%2C%20Who%20Is%20Eternal.mp3) @ 2015, GV Sound | ambient, soundscape | 2024/06 |
 | [Lzie - ツンデレソーダ](https://archive.org/download/lf232mp3/01.%20Lzie%20-%20%E3%83%84%E3%83%B3%E3%83%87%E3%83%AC%E3%82%BD%E3%83%BC%E3%83%80.mp3) @ 2024, Lost Frog Productions | mashcore, lolicore | 2024/06 |
-| [Nicorus - Faces](https://archive.org/download/digital-diamonds-105/%5BDigitalDiamonds105%5D_B1_Nicorus_-_Faces.mp3) @ 2024, Digital Diamonds | progressive trance | 2024/06 |
 | [Violet And The Mutants - Cum In My Face](https://archive.org/download/enrmp131_violet_and_the_mutants_-_violet_ep/03_violet_and_the_mutants_-_cum_in_my_face.mp3) @ 2007, Enough Records | electro pop | 2024/06 |
 | [Wrekkerz - Air](https://archive.org/download/wrekkerz-elements-sjsep-0301/wrekkerz-elements_sjsep-0301/04-wrekkerz-air.mp3) @ 2000, Sojus Records | triphop, electronic | 2024/06 |
 | [S.Z.I. - Jebeš Nacija](https://archive.org/download/nwtwo-0509-s.-z.-i.-jebes-nacija/NWTWO0509-S.Z.I.%20-%20Jebe%C5%A1%20Nacija.mp3) @ 1999, Nowaytwowayout. | hardcore, grindcore, punk rock | 2024/06 |
@@ -1228,7 +1209,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [macabro - Midnight Dub](https://archive.org/download/enrmp260_macabro_-_envelopes/14_macabro_-_midnight_dub.mp3) @ 2011, Enough Records | electronic, idm, glitch | 2024/06 |
 | [macabro - Footsteps](https://archive.org/download/enrmp260_macabro_-_envelopes/05_macabro_-_footsteps.mp3) @ 2011, Enough Records | drone ambient, downtempo | 2024/06 |
 | [macabro - Sweet Ginger](https://archive.org/download/enrmp260_macabro_-_envelopes/04_macabro_-_sweet_ginger.mp3) @ 2011, Enough Records | downtempo | 2024/06 |
-| [Granlab - Leuchtfeuer](http://web0.pv220.ncsrv.de/music/brq32_granlab_leuchtfeuer_ep/broque32_granlab-leuchtfeuer_ep-02_leuchtfeuer.mp3) @ 2007, Broque | minimal techno | 2024/05 |
 | [Palancar - Melting Into The Sun](https://archive.org/download/Palancar_HaloOfLight/Palancar%20-%20Halo%20of%20Light%20-%201-1%20-%202024%20-%2002-11-Melting%20Into%20The%20Sun.flac) @ 2024, Emergent World | downtempo, ambient | 2024/05 |
 | [Monof - Rejected feat.HatsuneMiku](https://archive.org/download/lf230mp3/04.%20Monof%20-%20Rejected%20feat.HatsuneMiku.mp3) @ 2024, Lost Frog Productions | mashcore | 2024/05 |
 | [Counterfly - the only land where (alec troniq remix)](http://www.broque.de/Music/brq147_-_counterfly_-_the_only_land_where/brq147_-_counterfly_-_the_only_land_where_-_02_the_only_land_where_alec_troniq_remix.mp3) @ 2023, Broque | electro house | 2024/05 |
@@ -1251,7 +1231,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Textural Being - Paix](https://archive.org/download/bsc_022/03_-_textural_being_-_paix_-_paix.mp3) @ 2012, Basic Sounds | dub techno | 2024/05 |
 | [Zark - Zark 10.2 (Atheist Remix)](https://archive.org/download/dfs026-zark-the-remixes-ep/%28DFS026%29%2001.%20Zark%20-%2010.2%20%28Atheist%20Remix%29_The%20Remixes%20EP.flac) @ 2024, Dancefloor Socialism | dark techno | 2024/05 |
 | [xaev - "Everyone Adores You" #jerseyclub](https://archive.org/download/lf230mp3/07.%20xaev%20-%20Everyone%20Adores%20You%20%23jerseyclub.mp3) @ 2024, Lost Frog Productions | electronic | 2024/05 |
-| [WINGO - Des\_Figs](https://archive.org/download/va-digital-spectr3s/06%20-%20WINGO%20-%20Des_Figs.mp3) @ 2024, Cian Orbe / Internet Daemon | electronic, downtempo, chillout | 2024/05 |
+| [WINGO - Des_Figs](https://archive.org/download/va-digital-spectr3s/06%20-%20WINGO%20-%20Des_Figs.mp3) @ 2024, Cian Orbe / Internet Daemon | electronic, downtempo, chillout | 2024/05 |
 | [We'll Promenade Like Dogs - Occipital Stem Project Retrieval](https://archive.org/download/well-promenade-like-dogs-adoil-09-streamline-exhibit/We%27ll%20Promenade%20Like%20Dogs%20-%20Adoil%20-%2005%20Occipital%20Stem%20Project%20Retrieval.mp3) @ 2014, Adoil Records | electronic | 2024/05 |
 | [We'll Promenade Like Dogs - Species Without Organs](https://archive.org/download/well-promenade-like-dogs-spine-narrative/We%27ll%20Promenade%20Like%20Dogs%20-%20Spine%20Narrative%20-%2001%20Species%20Without%20Organs.mp3) @ 2008, Adoil Records | drone ambient | 2024/05 |
 | [We'll Promenade Like Dogs - Illness in the Barrier](https://archive.org/download/well-promenade-like-dogs-instead-of-a-headsman-who-has-learned-to-hold-hands/We%27ll%20Promenade%20Like%20Dogs%20-%20Instead%20of%20a%20Headsman%20Who%20Has%20Learned%20to%20Hold%20Hands%20and%20Look%20Warmly%20into%20the%20Firmament%20-%2010%20Illness%20in%20the%20Barrier.mp3) @ 2011, Adoil Records | shogaze, ambient | 2024/05 |
@@ -1403,7 +1383,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Infecticide - Schönen ball](https://archive.org/download/Chansons_Tristes-15880/Infecticide_-_06_-_Schnen_ball.mp3) @ 2014, Da ! Heard It Records | industrial | 2024/03 |
 | [Infecticide - Bagarre générale](https://archive.org/download/Chansons_Tristes-15880/Infecticide_-_05_-_Bagarre_gnrale.mp3) @ 2014, Da ! Heard It Records | industrial | 2024/03 |
 | [Infecticide - Let me shave](https://archive.org/download/Chansons_Tristes-15880/Infecticide_-_02_-_Let_me_shave.mp3) @ 2014, Da ! Heard It Records | industrial | 2024/03 |
-| [Infecticide - Comme une gomme](https://archive.org/download/Chansons_Tristes-15880/Infecticide_-_01_-_Comme_une_gomme.mp3) @ 2014, Da ! Heard It Records | industrial | 2024/03 |
+| [Infecticide - Comme une gomme](https://archive.org/download/Chansons_Tristes-15880/Infecticide_-_01_-_Comme_une_gomme.mp3) @ 2014, Da ! Heard It Records | industrial, ebm | 2024/02 |
 | [Sven Phalanx - Smell Of Pain (feat. Miss Kitty) (Luft & Liebe Mix by CMO-Projekt)](https://archive.org/download/mhrk366/Sven%20Phalanx%20-%20S.P.Q.R%20-%2011%20Smell%20Of%20Pain%20%28feat.%20Miss%20Kitty%29%20%28Luft%20%26%20Liebe%20Mix%20by%20CMO-Projekt%29.mp3) @ 2023, Mahorka | electro techno | 2024/03 |
 | [Sven Phalanx - Angst](https://archive.org/download/mhrk366/Sven%20Phalanx%20-%20S.P.Q.R%20-%2001%20Angst.mp3) @ 2023, Mahorka | audiobook, cinematic | 2024/03 |
 | [Suicidas en el bosque negro - Futuro](https://archive.org/download/Mugre/06Futuro.mp3) @ 2020, Hueco Negro | electronic | 2024/03 |
@@ -1470,7 +1450,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Sascha Müller - The Unknown](https://archive.org/download/p107-sascha-muller-acid-maxx-ep/%28P107%29%2002.%20Sascha%20M%C3%BCller%20-%20The%20Unknown_Acid%20MAXX%20EP.flac) @ 2023, Psychocandies | acid techno | 2024/03 |
 | [Entertainment for the Braindead - Resolutions (Chris Summer Remix)](https://archive.org/download/netBloc_Vol_24_tiuqottigeloot-4412/Entertainment_for_the_Braindead_-_08_-_Resolutions_Chris_Summer_Remix.mp3) @ 2009, Free Music Archive | folktronic | 2024/03 |
 | [Amotken - Reversed Time](https://archive.org/download/AR-106/AR_106-VA-Vision-2024-FLAC-24bit.zip/AR_106-VA-Vision-2024-FLAC-24bit%2F03%20-%20Amotken%20-%20Reversed%20Time.flac) @ 2024, Abstrakt Reflections | electronic, idm | 2024/02 |
-| [Armada Racun - Kupu](https://archive.org/download/MusicMusicBeyondNoBordersVol1/08__Armada_Racun__Kupu.mp3) @ 2007, Yes No Wave Music | alternative rock | 2024/02 |
 | [Hengky Strawberry - Dancethedresdendancefloor](https://archive.org/download/MusicMusicBeyondNoBordersVol1/02__Hengky_Strawberry__dancethedresdendancefloor.mp3) @ 2007, Yes No Wave Music | electro house | 2024/02 |
 | [Dafuqex - False Idols](https://archive.org/download/SRS14506/Dafuqex%20-%20Centaur%20-%20False%20Idols%20-%2002%20False%20Idols.flac) @ 2021, Silent Running Scandal | progressive trance, dubstep | 2024/02 |
 | [DJ Iterate With Igor Amokian - Sanrio](https://archive.org/download/YamashiroyaClearance/07_Sanrio.flac) @ 2024, Treetrunk | techno | 2024/02 |
@@ -1506,7 +1485,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Jayson Hernández - Todo interior, es un exterior (feat. Valentina Aguilera)](https://archive.org/download/pn226/pn226_01_jayson-hernandez_todo-interior-es-un-exterior.mp3) @ 2023, Pueblo Nuevo | soundscape, downtempo, industrial | 2024/02 |
 | [Jesse Gallagher - The Inner Sound](https://archive.org/download/drifting-at-432-hz-unicorn-heads-1/The%20Inner%20Sound%20-%20Jesse%20Gallagher.mp3) @ 2023, Community Audio | ambient | 2024/02 |
 | [Jesse Gallagher - The Blue Pearl](https://archive.org/download/drifting-at-432-hz-unicorn-heads-1/The%20Blue%20Pearl%20-%20Jesse%20Gallagher.mp3) @ 2023, Community Audio | ambient | 2024/02 |
-| [Infecticide - Comme une gomme](https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Infecticide/Chansons_Tristes/Infecticide_-_01_-_Comme_une_gomme.mp3) @ 2014, Da ! Heard It Records | industrial, ebm | 2024/02 |
 | [Dynasty - A1](https://archive.org/download/432-hz-w996mb/Inner%20Dynasty%20-%20432%20HZ%20-%2001%20A1.flac) @ 2022, The Vapor Vault | electronic, triphop | 2024/02 |
 | [Insatiable Void - Lago del terror (feat Humanfobia)](https://archive.org/download/v-a-x-humanfobia-horrorlake/22%20-%20Insatiable%20Void%20-%20Lago%20del%20terror%20%28feat%20Humanfobia%29.mp3) @ 2023, Cian Orbe / Internet Daemon | industrial | 2024/02 |
 | [SubUnit - Sampling Decimal](https://archive.org/download/IP-018/IP-018-08-Sampling%20Decimal.mp3) @ 2024, INNERSPACE Prod. | downtempo | 2024/02 |
@@ -1519,7 +1497,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [The Cream Canteens - Roman Fortress](https://archive.org/download/03Djummi.005TheCreamCanteensModeratePerilRomanFortress/03-djummi.005-The_Cream_Canteens-Moderate_Peril-Roman_Fortress.mp3) @ 2016, djummi Records | psychedelic rock | 2024/02 |
 | [Fixinmytie - Tungsten](https://archive.org/download/LaptopHooligansXmasSpecialEdition/Fixinmytie-Tungsten.mp3) @ 2011, Laptop Hooligans | chipmusic, 8-bit | 2024/02 |
 | [GERT 3000 - Wo ist Walter?](https://archive.org/download/kellerloch-012/01%20-%20Wo%20ist%20Walter_.mp3) @ 2007, Kellerloch | techno | 2024/02 |
-| [Hengky Strawberry - dancethedresdendancefloor](https://archive.org/download/MusicMusicBeyondNoBordersVol1/02__Hengky_Strawberry__dancethedresdendancefloor.mp3) @ 2007, Yes No Wave Music | electro house | 2024/02 |
 | [Encased in Amber - Erum (The Pixel Door Remix)](https://archive.org/download/mhrk368/Encased%20in%20Amber%20-%20Story%20of%20Summer%20-%2007%20Erum%20%28The%20Pixel%20Door%20Remix%29.mp3) @ 2023, Mahorka | electronic, idm | 2024/02 |
 | [Encased in Amber - Erum (Tokee Remix)](https://archive.org/download/mhrk368/Encased%20in%20Amber%20-%20Story%20of%20Summer%20-%2009%20Erum%20%28Tokee%20Remix%29.mp3) @ 2023, Mahorka | electronic, idm | 2024/02 |
 | [CBR - System Execute](https://archive.org/download/lf214mp3/04.%20CBR%20-%20System%20Execute.mp3) @ 2023, Lost Frog Productions | breakcore, lolicore | 2024/02 |
@@ -1546,7 +1523,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Frank Fiott x LXE - Luqa (Continental Drift)](https://archive.org/download/FrankFiottLxe-Cb6Sessions/03%20Luqa%20%28Continental%20Drift%29.flac) @ 2020, Kill Your Own Archive | hiphop | 2024/01 |
 | [Audiodrome - Beta K](https://archive.org/download/4four004/03%20-%20Beta%20K.mp3) @ 2006, 4four Netlabel | electro | 2024/01 |
 | [Audiodrome - Bird Rib](https://archive.org/download/4four004/02%20-%20Bird%20Rib.mp3) @ 2006, 4four Netlabel | house, minimal techno | 2024/01 |
-| [The Ścisław Dercz Experience - Perestroika In Reverse - Parts I-IV](https://archive.org/download/IP-017/IP-017-01-Parts%20I-IV.mp3) @ 2023, 1834 | experimental, electronic, soundscape | 2024/01 |
+| [The Ścisław Dercz Experience - Perestroika In Reverse - Parts I-IV](https://archive.org/download/IP-017/IP-017-01-Parts%20I-IV.mp3) @ 2023, 1834 | experimental, electronica, soundscape | 2024/01 |
 | [Zeus Scientist - Nemo In Patria](https://archive.org/download/djummi.004_Zeus-Scientist_Zeus-LP/02-djummi.004-Zeus_Scientist-Zeus_LP-Nemo_In_Patria.mp3) @ 2013, djummi Records | breakbeat, triphop | 2024/01 |
 | [Zark - 9.1](https://archive.org/download/z9-zark-9/%28Z9%29%2001.%20Zark%20-%209.1_9.flac) @ 2023, Zarkon Records | minimal techno | 2024/01 |
 | [Vicnet - Up And Down](https://archive.org/download/Mr_Hadopi-5123/Vicnet_-_07_-_Up_And_Down.mp3) @ 2010, Da ! Heard It Records | electro | 2024/01 |
@@ -1645,7 +1622,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [The First Seed & Chic Gala - Reanimated Self](https://archive.org/download/Dtrash169-TheFirstSeedChicGala-FreeProstitute_596/dtrash169_04_reanimated_self.mp3) @ 2012, D-Trash Records | digital hardcore | 2023/10 |
 | [Sascha Muller - High Contrast](https://archive.org/download/cuts001-sascha-muller-high-contrast) @ 2023, [proper cuts recordings](https://archive.org/details/proper-cuts-recordings) | techno | 2023/10 |
 | [Plomqvist - Mantidianos (feat. Humanfobia) [BONKVLO 2022 Version]](https://archive.org/download/v-a-cross3s-triangl3s/01%20-%20Plomqvist%20-%20Mantidianos%20%28feat.%20Humanfobia%29%20%20%5BONKVLO%202022%20Version%5D.wav) @ 2022, Cian Orbe / Internet Daemon | industrial, darkwave | 2023/10 |
-| [Sol 1 - Hard Sync](https://archive.org/download/fressen014-sol-1-der-racher/%28Fressen014%29%2003.%20Sol%201%20-%20Hard%20Sync_Der%20R%C3%A4cher.flac) @ 2023, Fresscode Records | techno | 2023/10 |
 | [Raja Kirik - ACT II. Budhal Gumuruh](https://archive.org/download/yesno106/ACT%20II.%20Budhal%20Gumuruh.mp3) @ 2023, Yes No Wave Music | tribal, bass, electronic | 2023/10 |
 | [Raja Kirik - ACT III. Perangan](https://archive.org/download/yesno106/ACT%20III.%20Perangan.mp3) @ 2023, Yes No Wave Music | tribal, bass, electronic | 2023/10 |
 | [Raja Kirik - ACT IV. Slompret Slompret](https://archive.org/download/yesno106/ACT%20IV.%20Slompret%20Slompret.mp3) @ 2023, Yes No Wave Music | tribal, bass, electronic | 2023/10 |
@@ -1656,7 +1632,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Cistem Failure - Anywhere But Here](https://archive.org/download/nws.bpm0144/10%20Anywhere%20But%20Here.mp3) @ 2017, Riotska Records | alternative country | 2023/09 |
 | [Iliaque - Programmé](https://archive.org/download/mhrk360/02%20-%20Iliaque%20-%20Solace%20-%20Programm%C3%A9.mp3) @ 2023, Mahorka | triphop, electronic | 2023/09 |
 | [Global Goon - Trenklikky](https://www.upitup.com/controlcenter/catalogue/upfree79/mp3/Upfree79-Track06.mp3) @ 2023, [Upitup Records](https://www.upitup.com/) | electro | 2023/09 |
-| [Jazzdefector & Nulix - I'll Walk With You...](https://archive.org/download/JazzdefectorNulix-NorthSW/01.%20Jazzdefector%20%26%20Nulix%20-%20I%27ll%20Walk%20With%20You....flac) @ 2017, Silent Flow | ambient | 2023/09 |
 | [Longwave Radio - Tactics](https://archive.org/download/LongwaveRadio-Volume1/05%20Tactics.wav) @ 2011, Kill Your Own Archive | triphop | 2023/09 |
 | [Sobria Ebrietas - se.37-1](https://archive.org/download/mhrk360/03%20-%20Sobria%20Ebrietas%20-%20Solace%20-%20se.37-1.mp3) @ 2023, Mahorka | downtempo, electronic | 2023/09 |
 | [Mental Health Consumer - Deserved Diversions](https://archive.org/download/Everything_at_Once/11_Deserved%20Diversions.mp3) @ 2023, Believe In Billy Records | electronic | 2023/09 |
@@ -1704,14 +1679,13 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Dominik Vogel - Strange Loop](https://archive.org/download/Wuerfel38-DominikVogel-A_strange_loop/Wuerfel38-DominikVogel-03_Strange_Loop.mp3) @ 2023, Der kleine grüne Würfel | electronic, downtempo | 2023/08 |
 | [Dhavali Giri - (U can't be more mini) Tounekti](https://archive.org/download/dhavali-giri-barycentre/Dhavali%20Giri%20-%20Live%20%40%20KRAAK%20Festival%202022%20-%2002%20%28U%20can%27t%20be%20more%20mini%29%20Tounekti.wav) @ 2022, Echotope | electronica | 2023/08 |
 | [Detached - V51](https://archive.org/download/VariousArtists-NoisybeatSelectionVol.2noisybeat001/Detached-V51Www.noisybeat.com.mp3) @ 2008, [Noisybeat [Net]Label](https://archive.org/details/noisybeat) | dub techno | 2023/08 |
-| [Der Rächer - Hard Sync](https://archive.org/download/fressen014-sol-1-der-racher/%28Fressen014%29%2003.%20Sol%201%20-%20Hard%20Sync_Der%20R%C3%A4cher.flac) @ 2023, Fresscode Records | techno | 2023/08 |
+| [Sol 1 - Hard Sync](https://archive.org/download/fressen014-sol-1-der-racher/%28Fressen014%29%2003.%20Sol%201%20-%20Hard%20Sync_Der%20R%C3%A4cher.flac) @ 2023, Fresscode Records | techno | 2023/08 |
 | [Death Grips - Bubbles Buried In This Jungle (Explicit)](https://archive.org/download/bottomless-pit-flac/06.%20Death%20Grips%20-%20Bubbles%20Buried%20In%20This%20Jungle%20%28Explicit%29.flac) @ 2016, [Third Worlds](https://thirdworlds.net/) | hiphop, trap | 2023/08 |
 | [DasF - Coagulate](https://archive.org/download/das-f-trench/DasF_02%20-%20Coagulate.wav) @ 2023, Section 27 | electro techno, industrial | 2023/08 |
 | [DasF - An Endless End](https://archive.org/download/das-f-trench/DasF_04%20-%20An%20Endless%20End.wav) @ 2023, Section 27 | downtempo, ambient techno | 2023/08 |
 | [Daniel Stefanik - Has the Eagle Really been Landed](https://archive.org/download/1bit_013/1bit013_-_04_-_Daniel_Stefanik_-_Has_the_Eagle_Really_been_Landed.mp3) @ 2006, [1Bit Wonder](https://archive.org/details/1bit_wonder) | dub techno, ambient techno | 2023/08 |
 | [Dadub - Mechanics of Growth](https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/Dadub/Uno/Dadub_-_02_-_Mechanics_of_growth.mp3) @ 2012, [Aquitebump](https://www.aquietbump.com/) | dub techno | 2023/08 |
 | [Cousin Silas & Tim Jones & Kevin Lyons - Chaotic Shadow](https://archive.org/download/waag_rel117/09_Chaotic-Shadow.mp3) @ 2018, we are all ghosts | acid, electronic | 2023/08 |
-| [Cognition Delay - Leika's Heartbeat](https://archive.org/download/mhrk354/Cognition%20Delay%20-%20Mostly%20Dreaming%20-%2002%20Leika%27s%20Heartbeat.mp3) @ 2023, Mahorka | ambient techno, dark ambient | 2023/08 |
 | [Cognition Delay - Eyes Down](https://archive.org/download/mhrk354/Cognition%20Delay%20-%20Mostly%20Dreaming%20-%2005%20Eyes%20Down.mp3) @ 2023, Mahorka | ambient techno | 2023/08 |
 | [C-Rock - Seasons](https://archive.org/download/nws.bpm0137/07%20Seasons.mp3) @ 2006, Broque | house | 2023/08 |
 | [Bing Satellites - Electricity](https://archive.org/download/AlbumInADay/08BingSatellites-Electricity.mp3) @ 2010, BFW Recordings | electronic | 2023/08 |
@@ -1799,7 +1773,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Warahraan - Living in a Far Dream](https://archive.org/download/warahraan-living-in-a-far-dream/Warahraan%20-%20Living%20in%20a%20Far%20Dream%20-%2001%20Living%20in%20a%20Far%20Dream.mp3) @ 2017, soo.su | ambient | 2023/05 |
 | [Ulf Kramer - PPH](http://www.indigosilver.de/releases/isc024-Ulf_Kramer-Der_Letzte_Schrei/05-Ulf_Kramer-PPH.flac) @ 2013, Indigo Silver Club | progressive techno | 2023/05 |
 | [Ulf Kramer - Eviszeration](http://www.indigosilver.de/releases/isc024-Ulf_Kramer-Der_Letzte_Schrei/02-Ulf_Kramer-Eviszeration.flac) @ 2013, Indigo Silver Club | progressive techno | 2023/05 |
-| [Turnus - Heartglue](https://archive.org/download/ZIMMER079/Zimmer079.01_turnus_-_heartglue.mp3) @ 2011, Zimmer Records | melodic electronic, chillout | 2023/05 |
+| [Turnus - Heartglue](https://archive.org/download/ZIMMER079/Zimmer079.01_turnus_-_heartglue.mp3) @ 2011, Zimmer Records | melodic electronic, chillout | 2016/05 |
 | [Tomchilla & mexCalito - Mellow](https://archive.org/download/digital-diamonds-097/%5BDigitalDiamonds097%5D_B1_Tomchilla_%26_mexCalito_-_Mellow.mp3) @ 2023, Digital Diamonds | psytrance | 2023/05 |
 | [Thomas Park - Short Duet With Lap Harp and Harmonica](https://archive.org/download/SoundAndResonanceThomasPark/05_Short_Duet_With_Lap_Harp_and_Harmonica.flac) @ 2023, Treetrunk | soundscape | 2023/05 |
 | [strond - Impasse](https://archive.org/download/enrmp512_strond_-_latent_content/02_strond_-_impasse.mp3) @ 2023, Enough Records | electronic | 2023/05 |
@@ -2123,7 +2097,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Joaquín Gutiérrez Hadid - Vending Machine](https://impulsivehabitat.com/releases/001/ihab001-01-joaquin_gutierrez_hadid_-_vending_machine.mp3) @ 2009, Impulsive Habitat | soundscape | 2023/01 |
 | [Joaquín Gutiérrez Hadid - Trabajadores](https://impulsivehabitat.com/releases/001/ihab001-02-joaquin_gutierrez_hadid_-_trabajadores.mp3) @ 2009, Impulsive Habitat | fieldrecording | 2023/01 |
 | [ISZ (Miguel Isaza) - 200x](http://www.impulsivehabitat.com/releases/068/ihab068-01-isz-miguel_isaza_-_200x.flac) @ 2013, Impulsive Habitat | fieldrecording, soundscape | 2023/01 |
-| [Iliaque Ilion](https://archive.org/download/foot290/foot290_05-iliaque-ilion.mp3) @ 2022, Bump Foot | electronic, idm | 2023/01 |
+| [Iliaque - Ilion](https://archive.org/download/foot290/foot290_05-iliaque-ilion.mp3) @ 2022, Bump Foot | electronic, idm | 2023/01 |
 | [Hiroki Sasajima - Colony 17](https://impulsivehabitat.com/releases/040/ihab040-17-hiroki_sasajima_-_colony_17.mp3) @ 2012, Impulsive Habitat | fieldrecording | 2023/01 |
 | [Gregory Kramer - Steel 1](https://impulsivehabitat.com/releases/120/ihab120-03-gregory_kramer_-_steel_1.flac) @ 2016, Impulsive Habitat | fieldrecording | 2023/01 |
 | [Gregory Kramer - Crystal Marble and Plaster](https://impulsivehabitat.com/releases/120/ihab120-02-gregory_kramer_-_crystal_marble_and_plaster.flac) @ 2016, Impulsive Habitat | fieldrecording | 2023/01 |
@@ -2169,7 +2143,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [BitBasic - Wirral](https://archive.org/download/gs001-bitbasic/07%20-%20Wirral.flac) @ 2014, Get Some! Records | melodic electronic, idm | 2022/01 |
 | [Gypsy - Temptation (Le Père Noël nettoie l'appartement2 Mix)](https://archive.org/download/conception-of-a-stranger/07%20-%20Temptation%20%28Le%20P%C3%A8re%20No%C3%ABl%20nettoie%20l%27appartement%202%20Mix%29.mp3) @ 2021, Rodent Tapes | ambient, soundscape | 2022/01 |
 | [Lluvia Ácida - El camino de la ballena](https://archive.org/download/pnvny01/pnvny01_07_El-camino-de-la-ballena.mp3) @ 2021, Pueblo Nuevo | electronica, folktronic | 2021/09 |
-| [Morgen Wurde und Tis - Birgt (feat Maria Estrella)](http://www.broque.de/Music/brq134a_-_morgen_wurde_und_tis_-_zeitigt_2025remaster/brq134a_-_morgen_wurde_und_tis_-_zeitigt_-_02_birgt_-_feat_maria_estrella_2025remaster.mp3) @ 2020, Broque | deep house | 2021/07 |
 | [TA3P - Paint it black (Rolling Stones cover)](https://archive.org/download/va-60s70s-bands-tribute/19%20-%20TA3P%20-%20Paint%20it%20black%20%28Rolling%20Stones%20cover%29.mp3) @ 2020, Cian Orbe / Internet Daemon | progressive trance | 2021/07 |
 | [Lavoura - Deep Safe](https://archive.org/download/foot286/foot286_01-lavoura-deep_safe.mp3) @ 2021, [Bump Foot](https://www.bumpfoot.net/) | jazz house, acid jazz | 2021/05 |
 | [DJ R3V3R3ND MURD3R - In Limbo](https://archive.org/download/nws.bpm0175/01%20In%20Limbo.mp3) @ 2021, Netwaves | rnb, triphop | 2021/04 |
@@ -2237,7 +2210,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [SCHRANKE - Tau](https://archive.org/download/ET-031/ET-031-01-Tau.mp3) @ 2018, 1834 | ambient | 2019/06 |
 | [J.V. Asuar / Nico Rosenberg - Amanecer (Nico Rosenberg Remix)](https://archive.org/download/pn140/pn140_31_Amanecer_Nico-Rosenberg-Remix.flac) @ 2019, Pueblo Nuevo | ambient, soundscape | 2019/06 |
 | [r s v - Double-Slit Experiment](https://archive.org/download/enrmp433_r_s_v_-_clustered_regularly_interspaced_short_palindromic_repeats/03_r_s_v_-_double-slit_experiment.mp3) @ 2019, Enough Records | ambient, electronica | 2019/06 |
-| [mhzesent - \[untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2036%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2036%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
 | [Marcus Denight & Derek Nigell - Wintereason](https://archive.org/download/wintereason-ambyroad/01.Wintereason.mp3) @ 2019, United Studios Corporation | ambient, electronica | 2019/06 |
 | [Libet - Sleep](https://archive.org/download/ET-030/ET-030.zip/ET-030%2FET-030-01-Sleep.wav) @ 2018, 1834 | drone ambient, soundscape | 2019/06 |
 | [tsone - Armageddon Voucher](https://archive.org/download/ET-009/ET-009-02-Armageddon%20Voucher.mp3) @ 2017, 1834 | electronica, ambient | 2019/06 |
@@ -2256,7 +2229,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Ego Revenio - Umbrae Umbrarum](https://archive.org/download/mthr0022-EgoRevenio-VisIgnota/10%20-%20Umbrae%20Umbrarum.flac) @ 2019, Mothermantra Records | industrial, art pop | 2019/06 |
 | [translūcēre - Tranquility (translucere Remix)](https://archive.org/download/MoonsongRmx/03%20Tranquility%20%28translucere%20Remix%29.flac) @ 2019, Section 27 | electronic, idm, glitch | 2019/06 |
 | [7 The Hard Way - Matt's Nose](https://archive.org/download/7TheHardWay-7TheHardWar/02%20Matt%27s%20Nose.flac) @ 2005, Kill Your Own Archive | punk rock | 2019/06 |
-| [Louis Lingg and the Bombs - Bring It On](https://archive.org/download/BSCOMP0052/00-netBlocVol52_FLAC.zip/00-netBlocVol52_FLAC%2FnetBloc%20Vol%2052_%20Back%20to%20your%20regularly%20scheduled%20program%2F08%20-%20Louis%20Lingg%20and%20the%20Bombs%20-%20Bring%20It%20On.flac) @ 2019, blocSonic | punk rock | 2019/06 |
 | [Tony Cuffe - My Love 2](https://archive.org/download/RaretunesCuffeMyLove2/RaretunesCuffeMyLove2.flac) @ 2019, RareTunes | folk | 2019/06 |
 | [Tony Cuffe - My Love 1](https://archive.org/download/RaretunesCuffeMyLove1/RaretunesCuffeMyLove1.flac) @ 2019, RareTunes | folk | 2019/06 |
 | [tipsypoodl - file128](https://archive.org/download/MusikFuerSchwacheGeraete/file128.flac) @ 2019, About Tipsypoodl | experimental, electroacoustic | 2019/06 |
@@ -2288,19 +2260,19 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Mos Emvy - Prey](https://archive.org/download/BSMX0175/00-BSMX0175_FLAC-24Bit.zip/00-BSMX0175_FLAC-24Bit%2F2018%20-%20Mos%20Emvy%20-%20Mantra%2F03%20-%20Prey.flac) @ 2018, blocSonic | hiphop | 2019/06 |
 | [Stekalive - Fetysy Seta](https://archive.org/download/slc42.stekalive-europa/02.Stekalive-Fetysy_Seta-Europa_EP-Soisloscerdos_SLC42.flac) @ 2019, Soisloscerdos | electronic, minimal | 2019/06 |
 | [Sleepland - A Seashore Bungalow - Part 2](https://archive.org/download/ET-004/ET-004-02-Part%202.mp3) @ 2017, 1834 | drone ambient | 2019/06 |
-| [mhzesent - \[untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2024%20-untitled-.mp3) @ 2013, Skull Dungeon | hiphop | 2019/06 |
-| [mhzesent - \[untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2011%20-untitled-.mp3) @ 2013, Skull Dungeon | ambient | 2019/06 |
-| [mhzesent - \[untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2021%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
-| [mhzesent - \[untitled\] (w/ The Implicit Order)](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2008%20-untitled-%20%28w-%20The%20Implicit%20Order%29.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
-| [mhzesent - \[untitled](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2042%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
-| [mhzesent - \[untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2069%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
-| [mhzesent - \[untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2041%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
-| [mhzesent - \[untitled](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2059%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
-| [mhzesent - \[untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2052%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop, nujazz | 2019/06 |
-| [mhzesent - \[untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2056%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2024%20-untitled-.mp3) @ 2013, Skull Dungeon | hiphop | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2011%20-untitled-.mp3) @ 2013, Skull Dungeon | ambient | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2021%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
+| [mhzesent - [untitled\] (w/ The Implicit Order)](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2008%20-untitled-%20%28w-%20The%20Implicit%20Order%29.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2042%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2069%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2041%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2059%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2052%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop, nujazz | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2056%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
 | [Helaku - Industrial Acid Factory](https://archive.org/download/Helaku_SonOfABreakbeat/Helaku%20-%20Son%20of%20a%20Breakbeat%20-%2006%20Industrial%20Acid%20Factory.mp3) @ 2019, cOmaRecOrdz | acid | 2019/06 |
 | [Auditive Escape - Un Plongeon Céleste](https://archive.org/download/DWK372/Auditive_Escape_-_01_-_Un_Plongeon_Celeste.mp3) @ 2019, Dusted Wax Kingdom | ambient | 2019/06 |
-| [mhzesent - \[untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2054%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
+| [mhzesent - [untitled\]](https://archive.org/download/skull-dungeon-discography/mhzbeats.zip/mhzesent%20-%20Beat%20Tapes%20%231-%20%232-%20%233%20%282013%29%2Fmhzesent%20-%20Beat%20Tapes%20%231%2C%20%232%2C%20%233%20%282013%29%20-%2054%20-untitled-.mp3) @ 2013, Skull Dungeon | triphop | 2019/06 |
 | [Walt Thisney - The Eye in the Triangle](https://archive.org/download/WhaltThisney-TemporalTHisjuncture/TheEyeInTheTriangle.mp3) @ 2018, SPETTRO Rec. | chamber | 2019/06 |
 | [Clear Planet - Play With Young Soul](https://archive.org/download/ClearPlanetCC/03.%20Clear%20Planet%20-%20Play%20With%20Young%20Soul.mp3) @ 2014, Fuselab | electro house | 2019/05 |
 | [Hey Ray! - Kokoro (Glow Beyotch Remix)](https://archive.org/download/EE041/Hey%20Ray%21%20-%20Kokoro-%2010th%20Anniversary%20Edition%20-%2003%20Kokoro%20%28Glow%20Beyotch%20Remix%29.flac) @ 2018, Elegant Elephant | alternative pop, j-pop | 2019/05 |
@@ -2359,7 +2331,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Kevin Lyons - State Zero](https://archive.org/download/waag_rel115/06_State-Zero.mp3) @ 2018, we are all ghosts | ambient | 2019/04 |
 | [Hey Ray! - Kokoro](https://archive.org/download/EE041/Hey%20Ray!%20-%20Kokoro-%2010th%20Anniversary%20Edition%20-%2001%20Kokoro.flac) @ 2018, [Elegant Elephant](https://elegantelephant.cairobraga.com/en/) | alternative pop | 2019/04 |
 | [Hey Ray! - Kokoro (Cairo Braga Remix)](https://archive.org/download/EE041/Hey%20Ray!%20-%20Kokoro-%2010th%20Anniversary%20Edition%20-%2005%20Kokoro%20%28Cairo%20Braga%20Remix%29.flac) @ 2018, Elegant Elephant | electro pop | 2019/04 |
-| [Gypsy - Holding Up The World](https://archive.org/download/HoldingUpTheWorld/Holding%20Up%20The%20World.mp3) @ 2018, Rodent Tapes | downtempo | 2019/04 |
 | [Gypsy - Holding Up The World](https://archive.org/download/HoldingUpTheWorld/Holding%20Up%20The%20World.mp3) @ 2018, [Rodent Tapes](https://archive.org/details/rodenttapesbackstage) | world, asia dub, electronic | 2019/04 |
 | [Ghost Radio - zz 27 Twentysix](https://archive.org/download/phoke116/phoke116-_-27-_-Ghost_Radio-_-zz_27_Twentysix.mp3) @ 2016, Phonocake | downtempo | 2019/04 |
 | [Erich Schall - Angst vor dem Zugfahren](https://archive.org/download/Wuerfel24-ErichSchall-Gewichtheben/Wuerfel24-ErichSchall-02-Angst_vor_dem_Zugfahren.mp3) @ 2018, Der kleine grüne Würfel | techno | 2019/04 |
@@ -2449,7 +2420,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Nomotion - An Opium Dream](https://archive.org/download/Roots0065/Roots0065-VariousArtists-TheDeathRootsSyndicate-VolumeViflac.zip/Roots0065%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20VI%20%28FLAC%29%2F10%20-%20Nomotion%20-%20An%20Opium%20Dream.flac) @ 2017, Death Roots Syndicate | alternative rock | 2017/09 |
 | [Jeremiah Crow - Blood, Skulls, and Bats](https://archive.org/download/Roots0065/Roots0065-VariousArtists-TheDeathRootsSyndicate-VolumeViflac.zip/Roots0065%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20VI%20%28FLAC%29%2F08%20-%20Jeremiah%20Crow%20-%20Blood%2C%20Skulls%2C%20and%20Bats.flac) @ 2017, Death Roots Syndicate | alternative country | 2017/09 |
 | [Drop Jaw John - God Can You Help Me](https://archive.org/download/Roots0065/Roots0065-VariousArtists-TheDeathRootsSyndicate-VolumeViflac.zip/Roots0065%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20VI%20%28FLAC%29%2F07%20-%20Drop%20Jaw%20John%20-%20God%20Can%20You%20Help%20Me.flac) @ 2017, Death Roots Syndicate | alternative country | 2017/09 |
-| [Antic Clay - Mechanically Separated Blues](https://archive.org/download/Roots0065/Roots0065-VariousArtists-TheDeathRootsSyndicate-VolumeViflac.zip/Roots0065%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20VI%20%28FLAC%29%2F22%20-%20Antic%20Clay%20-%20Mechanically%20Separated%20Blues.flac) @ 2017, Death Roots Syndicate | alternative country | 2017/09 |
 | [4T Thieves - Amber](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi387e_4t_thieves-amber.ogg) @ 2017, Kahvi Collective | electronic | 2017/09 |
 | [Geolm - Cruise Control Battle (on the highway)](https://archive.org/download/Nu-Logic088/03.%20Geolm%20-%20Cruise%20Control%20Battle%20%28on%20the%20highway%29.mp3) @ 2017, Nu Logic | electronic, electro house | 2017/09 |
 | [4T Thieves - Aqua](https://archive.org/download/mhrk183/4t%20Thieves%20-%20Details%20-%2006%20Aqua.mp3) @ 2017, Mahorka | electronic | 2017/09 |
@@ -2623,7 +2593,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Crise Total - Vozes](https://archive.org/download/NXL114/07%20Vozes.mp3) @ 2016, Nacion Libre Records | anarcho punk | 2016/05 |
 | [Cousin Silas - Promenades](https://archive.org/download/CousinSilas-AmidstSilence/08.%20Promenades.mp3) @ 2015, [Batenim Netlabel](https://archive.org/details/batenimnetlabel) | ambient, soundscape, meditative | 2016/05 |
 | [Walter Fini - Perturbazione](https://archive.org/download/WalterFini-InassenzadiLuna/4.%20Perturbazione.mp3) @ 2015, Batenim Netlabel | ambient, downtempo | 2016/05 |
-| [Turnus - Heartglue](https://archive.org/download/ZIMMER122/Zimmer122.10_Turnus_-_Heartglue.mp3) @ 2015, Zimmer Records | ambient | 2016/05 |
 | [Synapset - Zapoj of the exotic viking](https://archive.org/download/BPIST002/synapset_-_musical_tourism_-_05_zapoj_of_the_exotic_viking.flac) @ 2010, [Basspistol](https://basspistol.com/) | dub | 2016/05 |
 | [Massimo Ruberti - Materia](https://archive.org/download/NostressNetlabelAnniversaryCompilationVol.4_201512/12.%20Materia%20-%20Massimo%20Ruberti.mp3) @ 2015, [Nostress Netlabel](http://www.nostressnetlabel.net/) | electronic | 2016/05 |
 | [Little Wanderer - Secret Garden](https://archive.org/download/LittleWanderer-MeowEPstorageunit011/01%20Secret%20Garden.m4a) @ 2016, [Storage Unit Netlabel](https://archive.org/download/StorageUnitNetlabel) | soundscape, dark ambient | 2016/05 |
@@ -2784,7 +2753,6 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Voodoo Puppets - Fucking Haribos](https://archive.org/download/SCL095/06_-_FUCKING_HARIBOS.flac) @ 2013, [Southern City‘s Lab](http://www.southerncitylab.net/) | punk rock | 2013/11 |
 | [The Frankenstone - Grab Satisfactions Before I Die](https://archive.org/download/Yesno074/13.TheFrankenstone-GrabSatisfactionsBeforeIDie.mp3) @ 2013, Yes No Wave Music | punk rock | 2013/11 |
 | [R. Lobster - Seismology](https://archive.org/download/siro587R.Lobster-Particles/01-R.Lobster-Seismology.mp3) @ 2013, Sirona-Records | drum'n'bass | 2013/11 |
-| [Louis Lingg and the Bombs - Bring It On](https://archive.org/download/NXL126/A%2005%20Bring%20It%20On.mp3) @ 2017, Nacion Libre Records | punk rock | 2013/11 |
 | [Kristina Aqua - Moonwalker](https://archive.org/download/ektoplazm-flac/VA%20-%20Karmatonic%20Vol.%202%20-%202013%20-%20FLAC.zip/03%20-%20Kristina%20Aqua%20-%20Moonwalker.flac) @ 2013, Karmatonic Records | electronica | 2013/10 |
 | [Kevin Bryce - Tree Veins](https://archive.org/download/mhrk111/mhrk111_Kevin_Bryce_03_Tree_veins.mp3) @ 2013, Mahorka | electronica | 2013/10 |
 | [Boogie Belgique - Mr. Fisher](https://archive.org/download/DWK217/Boogie_Belgique_-_05_-_Mr._Fisher.flac) @ 2013, Dusted Wax Kingdom | electroswing | 2013/10 |
@@ -2893,7 +2861,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [DARK.SINUS.WAVE - Creixent](https://archive.org/download/smon003_dark_sinus_wave_-_freeway_data_/03_dark_sinus_wave_-_creixent.mp3) @ 2010, Inrecs | drone ambient | 2011/02 |
 | [Adviruz - Imperial March (Darth Vader's Theme)](https://archive.org/download/P36-054/01ImperialMarch.mp3) @ 2011, [Pavillon36 Recordings](https://pavillon36-recordings.bandcamp.com/) | idm, glitch | 2011/02 |
 | [Niteffect - Plug and Lay Session @ Cöxpon - Part 18](https://archive.org/download/kreislauf082/18_kreislauf082.mp3) @ 2010, Kreislauf | electronic | 2011/01 |
-| [Niteffect - Plug and Lay Session @ Cöxpon - 12](https://archive.org/download/kreislauf082/12_kreislauf082.mp3) @ 2010, [Kreislauf](https://archive.org/details/kreislauf) | triphop | 2011/01 |
+| [Niteffect - Plug and Lay Session @ Cöxpon - Part 12](https://archive.org/download/kreislauf082/12_kreislauf082.mp3) @ 2010, [Kreislauf](https://archive.org/details/kreislauf) | triphop | 2011/01 |
 | [Juanitoss - Hola Hola Bossa Nova](https://archive.org/download/BSCOMP0024/07-Juanitos-HolaHolaBossaNova_192kb.mp3) @ 2009, blocSonic | latin pop, electro swing | 2011/01 |
 | [I Have A Box - Init](https://archive.org/download/FW054_IHaveABox/FW054-04_Init.mp3) @ 2010, [Fwonk](https://fwonk.co.uk/) | melodic electronic | 2010/12 |
 | [Olelé Brut - Que Ser† Ser† (Doris Day)](https://archive.org/download/sPE_0046/Olele_Brut_El_Egg_Album_10_Que_Ser_Ser_Doris_Day.mp3) @ 2010, [suRRism Phonoethics](https://archive.org/details/surrism-phonoethics) | folk | 2010/09 |
