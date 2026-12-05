@@ -173,7 +173,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Raúl Díaz Palomar - Distant Closeness](https://archive.org/download/raul-diaz-palomar-original-music-for-around-the-dream-2025/Rau%CC%81l%20Di%CC%81az%20Palomar%20-%20Original%20Music%20for%20%27Around%20the%20Dream%27%20-%2004%20Distant%20Closeness.mp3) @ 2025, Vulpiano Records | electronic | 2026/09 |
 | [Raúl Díaz Palomar - Around the Dream](https://archive.org/download/raul-diaz-palomar-original-music-for-around-the-dream-2025/Rau%CC%81l%20Di%CC%81az%20Palomar%20-%20Original%20Music%20for%20%27Around%20the%20Dream%27%20-%2001%20Around%20the%20Dream.mp3) @ 2025, Vulpiano Records | electronic | 2026/09 |
 | [Pulsar + Demetrio Cecchitelli - Cosmic Dream](https://archive.org/download/mhrk506/Pulsar%20%2B%20Demetrio%20Cecchitelli%20-%20Fade%20In%20Brighter%20Age%20-%2001%20Cosmic%20Dream.mp3) @ 2026, Mahorka | electoacoustic, nujazz | 2026/09 |
-| [Elastrum vs Astrum - Hemphead](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi503a_elastrum_vs_astrum-hemphead.ogg) @ 2026, Kahvi Collective | electronic, ambient | 2026/09 |
+| [Elastrum vs Astrum - Hemphead](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi503a_elastrum_vs_astrum-hemphead.ogg) @ 2026, Kahvi Collective | electronic, ambient | 2026/09 |
 | [deeload - Zealot](https://archive.org/download/deeload-pulse/deeload%20-%20Zealot.flac) @ 2026, arcaraai music | downtempo, world | 2026/09 |
 | [deeload - Resolver](https://archive.org/download/deeload-pulse/deeload%20-%20Resolver.flac) @ 2026, [arcaraai music](https://archive.org/details/arcaraai-music) | downtempo, world | 2026/09 |
 | [nmi! - Waxcloth (Amiga Version)](https://archive.org/download/wuerfel47-die_nmi-total_club_destruction/Wuerfel47-die_nmi%21-19-Waxcloth_%28Amiga_Version%29.mp3) @ 2026, Der kleine grüne Würfel | electro | 2026/08 |
@@ -245,14 +245,14 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Scintalekt - Cyberfilm Noir](https://archive.org/download/digital-diamonds-115/%5BDigitalDiamonds115%5D_B2_Scintalekt_-_Cyberfilm_Noir.mp3) @ 2026, Digital Diamonds | progressive trance | 2026/07 |
 | [Scintalekt - Bittersweet](https://archive.org/download/digital-diamonds-115/%5BDigitalDiamonds115%5D_B1_Scintalekt_-_Bittersweet.mp3) @ 2026, Digital Diamonds | progressive trance | 2026/07 |
 | [Scintalekt - Retropolis](https://archive.org/download/digital-diamonds-115/%5BDigitalDiamonds115%5D_A1_Scintalekt_-_Retropolis.mp3) @ 2026, Digital Diamonds | progressive trance | 2026/07 |
-| [Brioskj - The Persuaders!](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi502e_brioskj-the_persuaders!.ogg) @ 2026, Kahvi Collective | electronic | 2026/07 |
-| [Brioskj - A Weird Dream](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi502b_brioskj-a_weird_dream.ogg) @ 2026, Kahvi Collective | electronic | 2026/07 |
-| [Brioskj - The Forbidden Fruit](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi502a_brioskj-the_forbidden_fruit.ogg) @ 2026, Kahvi Collective | electronic | 2026/07 |
+| [Brioskj - The Persuaders!](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi502e_brioskj-the_persuaders!.ogg) @ 2026, Kahvi Collective | electronic | 2026/07 |
+| [Brioskj - A Weird Dream](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi502b_brioskj-a_weird_dream.ogg) @ 2026, Kahvi Collective | electronic | 2026/07 |
+| [Brioskj - The Forbidden Fruit](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi502a_brioskj-the_forbidden_fruit.ogg) @ 2026, Kahvi Collective | electronic | 2026/07 |
 | [Jawhinge - a_beat](https://archive.org/download/mhrk498/Jawhinge%20-%20WeirdWired%20-%2002%20a_beat.mp3) @ 2026, Mahorka | electronic, idm | 2026/07 |
 | [Big Blood - We Are Endless](https://archive.org/download/weird-road_b8cf1d30c2de/05%20Big%20Blood%20-%20We%20Are%20Endless.flac) @ 2022, Dontrustheruin Records | psychedelic rock, shoegaze | 2026/06 |
 | [Big Blood - Maybe Its Alright](https://archive.org/download/weird-road_b8cf1d30c2de/04%20Big%20Blood%20-%20Maybe%20Its%20Alright.flac) @ 2022, Dontrustheruin Records | alternative rock | 2026/06 |
 | [Simon Wilkinson - Parallax Frequency Shift](https://archive.org/download/freefloatingmusic032/04%20Parallax%20Frequency%20Shift.flac) @ 216, Free Floating Music | ambient | 2026/06 |
-| [Remote Guest List - When angels descend](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi479p_remote_guest_list-when_angels_descend.ogg) @ 2023, Kahvi Collective | electronic | 2026/06 |
+| [Remote Guest List - When angels descend](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi479p_remote_guest_list-when_angels_descend.ogg) @ 2023, Kahvi Collective | electronic | 2026/06 |
 | [Dominik Vogel - untold fortune](https://archive.org/download/Wuerfel45-DominikVogel-Temple_of_the_Rubberduck/Wuerfel45-Dominik_Vogel-02-untold_fortune.mp3) @ 2026, Der kleine grüne Würfel | electronic | 2026/06 |
 | [Dominik Vogel - the song of binding](https://archive.org/download/Wuerfel45-DominikVogel-Temple_of_the_Rubberduck/Wuerfel45-Dominik_Vogel-03-the_song_of_binding.mp3) @ 2026, Der kleine grüne Würfel | electronic | 2026/06 |
 | [Sternenspringer - Fluganzug](https://mirror.dotplex.de/tonatom/media/142/flac/tonAtom.142_Sternenspringer_Antipode_03_Fluganzug.flac) @ 2021, tonAtom | progressive trance | 2026/06 |
@@ -294,17 +294,17 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Copy Your Idols - This Heart Doesn't Live Here Anymore](https://archive.org/download/enrmp562_copy_your_idols_-_music_for_the_helpless/09_copy_your_idols_-_this_heart_doesn_t_live_here_anymore.mp3) @ 2026, Enough Records | electronic | 2026/05 |
 | [Charles Rice Goff III - Pay The Subscription](https://archive.org/download/SoCalledSolutionsToTheHumanPredicament/04PayTheSubscription.flac) @ 2026, Taped Rugs Productions Audio | electronic, acid | 2026/05 |
 | [Black Market Brains - OLDTVMANSFACE (original RING transmission remix)](https://archive.org/details/va-you-pressed-play...-now-you-have-seven-days) @ 2026, Down of Darkness | industrial | 2026/05 |
-| [Rephazer - Nippers](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi501c_rephazer-nippers.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
+| [Rephazer - Nippers](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi501c_rephazer-nippers.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
 | [Muldavo - Reiko's Diary](https://archive.org/download/ring-black-market-brains/07%20-%20Muldavo%20-%20Reikos%20Diary.mp3) @ 2026, Dawn of the Darkness | industrial, electronic, experimental | 2026/05 |
 | [Muldavo - You Watched The Cursed Video](https://archive.org/download/ring-black-market-brains/03%20-%20Muldavo%20-%20You%20Watched%20The%20Cursed%20Video.mp3) @ 2026, Dawn of the Darkness | electronic, experimental | 2026/05 |
 | [Black Market Brains - Showtime With Kashiwada](https://archive.org/download/ring-black-market-brains/05%20-%20Black%20Market%20Brains%20-%20Showtime%20With%20Kashiwada.mp3) @ 2026, Dawn of the Darkness | melodic electronic | 2026/05 |
 | [Black Market Brains - RASEN (74262918 pReseNt)](https://archive.org/download/ring-black-market-brains/02%20-%20Black%20Market%20Brains%20-%20RASEN%20%2874262918%20pReseNt%29.mp3) @ 2026, Dawn of the Darkness | industrial, electronic | 2026/05 |
-| [Planet Boelex - Vacuum](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi500i_planet_boelex-vacuum.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
-| [Planet Boelex - Blackholes](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi500h_planet_boelex-blackholes.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
-| [Planet Boelex - Vortices](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi500g_planet_boelex-vortices.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
-| [Planet Boelex - Double Standards](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi500f_planet_boelex-double_standards.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
-| [Planet Boelex - Sideways](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi500e_planet_boelex-sideways.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
-| [Planet Boelex - Rabbitholes](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi500a_planet_boelex-rabbitholes.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
+| [Planet Boelex - Vacuum](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi500i_planet_boelex-vacuum.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
+| [Planet Boelex - Blackholes](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi500h_planet_boelex-blackholes.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
+| [Planet Boelex - Vortices](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi500g_planet_boelex-vortices.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
+| [Planet Boelex - Double Standards](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi500f_planet_boelex-double_standards.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
+| [Planet Boelex - Sideways](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi500e_planet_boelex-sideways.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
+| [Planet Boelex - Rabbitholes](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi500a_planet_boelex-rabbitholes.ogg) @ 2026, Kahvi Collective | melodic electronic | 2026/05 |
 | [Wivresse - Kiss the abyss](https://archive.org/download/v-a-lust-for-a-vampire/11%20-%20Wivresse%20-%20Kiss%20the%20abyss.mp3) @ 2026, Dawn of Darkness | electronic | 2026/05 |
 | [Pizzabox - Vampires Get Kicked!!](https://archive.org/download/v-a-lust-for-a-vampire/25%20-%20Pizzabox%20-%20Vampires%20Get%20Kicked%21%21.mp3) @ 2026, Dawn of Darkness | electronic, 8-bit | 2026/05 |
 | [RAUPPWAR - Dust Poem (Remix)](https://archive.org/download/v-a-lust-for-a-vampire/15%20-%20RAUPPWAR%20-%20Dust%20Poem%20%28Remix%29.mp3) @ 2026, Dawn of Darkness | electro house | 2026/05 |
@@ -481,8 +481,8 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Transient - ismschism](https://archive.org/download/return_to_the_white_blazes-21913/transient_-_07_-_ismschism.mp3) @ 2016, Noisy Vagabond | electronic, idm | 2025/12 |
 | [Transient - Powerful Place](https://archive.org/download/transient-abide/transient%20-%20abide%20-%2004%20powerful%20place.mp3) @ 2021, Noisy Vagabond | electronic | 2025/12 |
 | [Sascha Müller - T8CiD a42](https://archive.org/download/p145-sascha-muller-t8cid-traxx-vol.22/%28P145%29%2002.%20Sascha%20M%C3%BCller%20-%20T8CiD%20a42_T8CID%20Traxx%20Vol.%2022.flac) @ 2025, Psychocandies | acid techno | 2025/12 |
-| [Tom Bragl - Synchronous Orbit](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi499k_tom_bragl-synchronous_orbit.ogg) @ 2025, Kahvi Collective | ambient | 2025/12 |
-| [Tom Bragl - Tidal Force](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi499j_tom_bragl-tidal_force.ogg) @ 2025, Kahvi Collective | idm, electronic | 2025/12 |
+| [Tom Bragl - Synchronous Orbit](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi499k_tom_bragl-synchronous_orbit.ogg) @ 2025, Kahvi Collective | ambient | 2025/12 |
+| [Tom Bragl - Tidal Force](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi499j_tom_bragl-tidal_force.ogg) @ 2025, Kahvi Collective | idm, electronic | 2025/12 |
 | [Substak + LR Friberg - Like Thought Beneath Sleep](https://archive.org/download/mhrk468/Substak%20%2B%20LR%20Friberg%20-%20The%20White%20Between%20Words%20-%2002%20Like%20Thought%20Beneath%20Sleep.mp3) @ 2025, Mahorka | ambient, downtempo | 2025/12 |
 | [Stereokollektor - Euphoria](https://archive.org/download/enrmp555_stereokollektor_-_holly_graphic_sound_archives/03_stereokollektor_-_euphoria.mp3) @ 2025, Enough Records | bass, triphop, soul | 2025/12 |
 | [sevensy + Roberto Vodanović Čopor - fortification](https://archive.org/download/mhrk466/sevensy%20%2B%20Roberto%20Vodanovi%C4%87%20%C4%8Copor%20-%20refug3%20-%2009%20fortification.mp3) @ 2025, Mahorka | ambient, electroacoustic | 2025/12 |
@@ -513,7 +513,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Marie Wilhelmine Anders - Fire (Illuvia Inversion)](http://www.broque.de/Music/brq158_marie_wilhelmine_anders_-_fire_remixes/brq158_03_marie_wilhelmine_anders_-_fire_illuvia_inversion.mp3) @ 2025, Broque | triphop | 2025/11 |
 | [Marie Wilhelmine Anders - Fire (Art Cuebik Remix)](http://www.broque.de/Music/brq158_marie_wilhelmine_anders_-_fire_remixes/brq158_02_marie_wilhelmine_anders_-_fire_art_cuebik_remix.mp3) @ 2025, Broque | drum and bass | 2025/11 |
 | [Marie Wilhelmine Anders - Fire (2024 Original Mix)](http://www.broque.de/Music/brq158_marie_wilhelmine_anders_-_fire_remixes/brq158_01_marie_wilhelmine_anders_-_fire_2024_original_mix.mp3) @ 2025, Broque | electronic | 2025/11 |
-| [Lucasle - Time Between](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi498a_lucasle-time_between.ogg) @ 2025, Kahvi Collective | melodic electronic | 2025/11 |
+| [Lucasle - Time Between](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi498a_lucasle-time_between.ogg) @ 2025, Kahvi Collective | melodic electronic | 2025/11 |
 | [Jari Pitkänen - Sirin](https://archive.org/download/enrmp305_jari_pitkanen_-_sirin/01_jari_pitkanen_-_sirin.mp3) @ 2012, Enough Records | ambient, drone | 2025/11 |
 | [Seazo - Black Moon](https://archive.org/download/enrmp351_seazo_-_a_tribute_to_cosmos/05_seazo_-_black_moon.mp3) @ 2014, Enough Records | electronic, idm | 2025/11 |
 | [Seazo - Flush](https://archive.org/download/enrmp351_seazo_-_a_tribute_to_cosmos/03_seazo_-_flush.mp3) @ 2014, Enough Records | electronic, idm | 2025/11 |
@@ -524,10 +524,10 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Bunshi - Dance Practice](https://archive.org/download/slc85.bunshi-dance_practice/1.Bunshi-Dance_Practice-Dance_Practice-Soisloscerdos_SLC85.flac) @ 2025, Soisloscerdos | progressive trance | 2025/11 |
 | [Bunshi - Moving Body To The Music](https://archive.org/download/slc85.bunshi-dance_practice/2.Bunshi-Moving_Body_To_The_Music-Dance_Practice-Soisloscerdos_SLC85.flac) @ 2025, Soisloscerdos | progressive techno | 2025/11 |
 | [苦い寒さ - 寒さの中で死ぬ](https://archive.org/download/BFTG_261/01%20%E5%AF%92%E3%81%95%E3%81%AE%E4%B8%AD%E3%81%A7%E6%AD%BB%E3%81%AC.flac) @ 2025, Bayview Financial Trading Group | drone ambient | 2025/10 |
-| [Weldroid - Space](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi497a_weldroid-space.ogg) @ 2025, Kahvi Collective | electronic | 2025/10 |
-| [Weldroid - Mountaintop](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi497b_weldroid-mountaintop.ogg) @ 2025, Kahvi Collective | electronic | 2025/10 |
-| [Weldroid - Castle](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi497c_weldroid-castle.ogg) @ 2025, Kahvi Collective | electronic | 2025/10 |
-| [Weldroid - Desert](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi497d_weldroid-desert.ogg) @ 2025, Kahvi Collective | electronic, downtempo | 2025/10 |
+| [Weldroid - Space](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi497a_weldroid-space.ogg) @ 2025, Kahvi Collective | electronic | 2025/10 |
+| [Weldroid - Mountaintop](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi497b_weldroid-mountaintop.ogg) @ 2025, Kahvi Collective | electronic | 2025/10 |
+| [Weldroid - Castle](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi497c_weldroid-castle.ogg) @ 2025, Kahvi Collective | electronic | 2025/10 |
+| [Weldroid - Desert](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi497d_weldroid-desert.ogg) @ 2025, Kahvi Collective | electronic, downtempo | 2025/10 |
 | [Toni Dimitrov + Dionisaf - Orthodoxy](https://archive.org/download/mhrk455/Toni%20Dimitrov%20%2B%20Dionisaf%20-%20Pastoral%20-%2002%20Orthodoxy.mp3) @ 2025, Mahorka | ambient, soundscape | 2025/10 |
 | [Radical Elsewhere - Holloway 1992](https://archive.org/download/enrmp523_radical_elsewhere_-_places__for_those_that_know/02_radical_elsewhere_-_holloway_1992.mp3) @ 2023, Enough Records | electronic, idm, ambient | 2025/10 |
 | [Pudova - Deep Inside (Taavi Remix)](https://archive.org/download/digital-diamonds-111/%5BDigitalDiamonds111%5D_B1_Pudova_-_Deep_Inside_%28Taavi_Remix%29.mp3) @ 2025, Digital Diamonds | pprogressive trance | 2025/10 |
@@ -620,19 +620,19 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Notstandskomitee - Food Fraud Think Tank](https://archive.org/download/phokes150/phokes150-01-_-VA-_-Phonocake_Anniversary_Compilation_01-_-flac.zip/%5Bphokes150-01%5D%20V.A.%20-%20Phonocake%20Anniversary%20Compilation%2001%20%28flac%29%2Fphokes150-01-_-08-_-Notstandskomitee-_-FoodFraudThinkTank.flac) @ 2025, Phonocake | electronic, electroacoustic | 2025/08 |
 | [Ghost Radio - Phonocake 20 ii](https://archive.org/download/phokes150/phokes150-01-_-VA-_-Phonocake_Anniversary_Compilation_01-_-flac.zip/%5Bphokes150-01%5D%20V.A.%20-%20Phonocake%20Anniversary%20Compilation%2001%20%28flac%29%2Fphokes150-01-_-02-_-Ghost_Radio-_-Phonocake_20_ii.flac) @ 2025, Phonocake | electronic, electroacoustic | 2025/08 |
 | [Jerzz - Aurora Borealis](https://archive.org/download/dfs033-various-netlabel-day-2025-techno-warriors/%28DFS033%29%2004.%20Jerzz%20-%20Aurora%20Borealis_Netlabel%20Day%202025%20Techno%20Warriors.flac) @ 2025, Dancefloor Socialism | acid techno | 2025/08 |
-| [WDX - Integer](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494m_wdx-integer.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Interval](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494l_wdx-interval.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Big](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494k_wdx-big.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Open](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494j_wdx-open.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Ordinal](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494i_wdx-ordinal.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Nominal](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494h_wdx-nominal.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Dark](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494g_wdx-dark.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Operational](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494f_wdx-operational.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Machine](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494e_wdx-machine.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Continuous](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494d_wdx-continuous.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Discrete](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494c_wdx-discrete.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Secondary](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494b_wdx-secondary.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
-| [WDX - Primary](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi494a_wdx-primary.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Integer](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494m_wdx-integer.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Interval](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494l_wdx-interval.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Big](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494k_wdx-big.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Open](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494j_wdx-open.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Ordinal](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494i_wdx-ordinal.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Nominal](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494h_wdx-nominal.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Dark](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494g_wdx-dark.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Operational](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494f_wdx-operational.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Machine](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494e_wdx-machine.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Continuous](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494d_wdx-continuous.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Discrete](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494c_wdx-discrete.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Secondary](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494b_wdx-secondary.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
+| [WDX - Primary](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi494a_wdx-primary.ogg) @ 2025, Kahvi Collective | downtempo, electro acoustic | 2025/08 |
 | [Nuearz - Ground Water](https://archive.org/download/mhrk451/Nuearz%20-%20Voices%20carry%20through%20history%20%28Reincarnation%20and%20Topology%29%20-%2011%20Ground%20Water.mp3) @ 2025, Mahorka | electronic, electro wave | 2025/08 |
 | [Nuearz - Sutra](https://archive.org/download/mhrk451/Nuearz%20-%20Voices%20carry%20through%20history%20%28Reincarnation%20and%20Topology%29%20-%2008%20Sutra.mp3) @ 2025, Mahorka | electronic, electro wave | 2025/08 |
 | [Nuearz - Portrait](https://archive.org/download/mhrk451/Nuearz%20-%20Voices%20carry%20through%20history%20%28Reincarnation%20and%20Topology%29%20-%2006%20Portrait.mp3) @ 2025, Mahorka | electronic, electro wave | 2025/08 |
@@ -726,7 +726,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Singularity Observatory - Blue Cloud Number Nine](https://archive.org/download/enrmp545_singularity_observatory_-_aeon_thunders/03_singularity_observatory_-_blue_cloud_number_nine.mp3) @ 2025, Enough Records | melodic electronic | 2025/07 |
 | [El Morgan - A Song For Punk Davey](https://archive.org/download/ElMorgan-SongsFromTheLowerDeck/03%20A%20Song%20For%20Punk%20Davey.flac) @ 2008, Kill Your Own Archive | alternative country | 2025/07 |
 | [El Morgan - As Far As I Can See](https://archive.org/download/ElMorgan-SongsFromTheLowerDeck/06%20As%20Far%20As%20I%20Can%20See.flac) @ 2008, Kill Your Own Archive | alternative country | 2025/07 |
-| [Isien - Bliss More](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi496a_isien-bliss_more.ogg) @ 2025, Kahvi Collective | electronic | 2025/07 |
+| [Isien - Bliss More](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi496a_isien-bliss_more.ogg) @ 2025, Kahvi Collective | electronic | 2025/07 |
 | [AM/PM Programme - Voimatanssi](https://archive.org/download/kovaweb20/kovaweb20-flac.zip/07%20-%20AM-PM%20Programme%20-%20Voimatanssi.flac) @ 2025, Kovaydin.NET | hardcore techno | 2025/07 |
 | [Jeff Gburek - Ray Thani](https://archive.org/download/mhrk448/Jeff%20Gburek%20-%20The%20Bridge%20Of%20Many%20Shapes%20-%2007%20Ray%20Thani.mp3) @ 2025, Mahorka | soundscape, electro acoustic | 2025/07 |
 | [4T Thieves + Weldroid - Microbia](https://archive.org/download/mhrk452/06%204T%20Thieves%20%2B%20Weldroid%20-%20Microbia.mp3) @ 2025, Mahorka | electronic | 2025/07 |
@@ -767,7 +767,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Jazzaria.com - Regrowth](https://archive.org/download/jazzaria_regrowth/regrowth.flac) @ 2025, Jazzaria | electronic, dub | 2025/04 |
 | [Iliaque - Héliaque](https://archive.org/download/PICPACK260/%28PICPACK260%29%20Iliaque%20-%20Fractal%20%282021%29/05%20Iliaque%20-%20H%C3%A9liaque.flac) @ 2021, Picpack | electronic, idm | 2025/04 |
 | [Hyperex Machina - artificial stupidity](https://archive.org/download/ende615-hyperex-machina-mechanisms-v/05%20-%20%20Hyperex%20Machina%20-%20artificial%20stupidity.flac) @ 2025, ENDE Records | electronica | 2025/04 |
-| [Howler - Sinner to be](https://files.scene.org/view/music/groups/kahvicollective/kahvi492c_howler-sinner_to_be.ogg) @ 2025, Kahvi Collective | downtempo, electronic | 2025/04 |
+| [Howler - Sinner to be](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi492c_howler-sinner_to_be.ogg) @ 2025, Kahvi Collective | downtempo, electronic | 2025/04 |
 | [GranLab - Movements](http://www.broque.de/Music/brq154_granlab_-_movements_ep/brq154_granlab_-_04_movements.mp3) @ 2025, Broque | electro techno | 2025/04 |
 | [Fabien Robbe - Piper is drunk](https://archive.org/download/mhrk436/Fabien%20Robbe%20-%20Skeudenno%C3%B9%20-%2004%20Piper%20is%20drunk.mp3) @ 2025, Mahorka | electronic, experimental | 2025/04 |
 | [Ernst Busch / Hanns Eisler - Ami - go home!](https://archive.org/details/78_ami-go-home_ernst-busch-hanns-eisler_gbia7034221a/Ami+-+go+home%21+-+Ernst+Busch+-+Hanns+Eisler.flac) @ 1950, Eterna | political chanson | 2025/04 |
@@ -852,7 +852,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Caleidisco - Star Festival (Super Mario Galaxy Remix)](https://archive.org/download/star-festival-super-mario-galaxy-remix-pd8mry/Caleidisco%20-%20Star%20Festival%20%28Super%20Mario%20Galaxy%20Remix%29.flac) @ 2018, The Vapor Vault | chipmusic | 2025/02 |
 | [Amotken - Reverse Time](https://archive.org/download/AR-106/AR_106-VA-Vision-2024-FLAC-24bit.zip/AR_106-VA-Vision-2024-FLAC-24bit%2F03%20-%20Amotken%20-%20Reversed%20Time.flac) @ 2024, Abstrakt Reflections | electronic, idm | 2025/02 |
 | [Magnetic Tapes - Hold Your Body](https://archive.org/download/enrcmp23_-_meet_me_at_kuiper_s/106_magnetic_tapes_-_hold_your_body.mp3) @ 2022, Enough Records | synthwave, electro house | 2025/02 |
-| [4T Thieves - Fragment 8](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi488h_4t_thieves-fragment_8.ogg) @ 2024, Kahvi Collective | electronic | 2025/02 |
+| [4T Thieves - Fragment 8](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi488h_4t_thieves-fragment_8.ogg) @ 2024, Kahvi Collective | electronic | 2025/02 |
 | [Insatiable Void - Numb And Alone](https://archive.org/download/variis-sonis-album/02%20-%20Numb%20And%20Alone.mp3) @ 2024, Dawn of Darkness | glitchstep, trap | 2025/02 |
 | [Insatiable Void - Frīgedæg þone þrēotēoðan](https://archive.org/download/variis-sonis-album/05%20-%20Fr%C4%ABged%C3%A6g%20%C3%BEone%20%C3%BEr%C4%93ot%C4%93o%C3%B0an.mp3) @ 2024, Dawn of Darkness | glitchstep, trap | 2025/02 |
 | [Insatiable Void - Stars Above](https://archive.org/download/variis-sonis-album/13%20-%20Stars%20Above.mp3) @ 2024, Dawn of Darkness | synthpop | 2025/02 |
@@ -879,7 +879,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Ekoplex - Graxon](https://archive.org/download/EKTLP01/03_-_Ekoplex_-_Graxon.flac) @ 2008, Ektoplazm | psytrance | 2025/01 |
 | [Caleidisco - Auros (Dreaml4nd Remix)](https://archive.org/download/collided-w9b7rv/Caleidisco%20-%20Collided%20-%2013%20Auros%20%28Dreaml4nd%20Remix%29.flac) @ 2018, The Vapor Vault | psytrance | 2025/01 |
 | [Caleidisco - Pirnythia (Stoik Remix)](https://archive.org/download/collided-w9b7rv/Caleidisco%20-%20Collided%20-%2002%20Pirnythia%20%28Stoik%20Remix%29.flac) @ 2018, The Vapor Vault | triphop | 2025/01 |
-| [Brioskj - Birthday in Heaven](https://files.scene.org/view/music/groups/kahvicollective/kahvi489b_brioskj-birthday_in_heaven.ogg) @ 2024, Kahvi Collective | electronic | 2025/01 |
+| [Brioskj - Birthday in Heaven](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi489b_brioskj-birthday_in_heaven.ogg) @ 2024, Kahvi Collective | electronic | 2025/01 |
 | [505 - Yaataaru](https://archive.org/download/enrmp368_505_-_relix__1996-2013_/36_505_-_yaataaru.mp3) @ 2015, Enough Records | 8-bit, chiptune | 2025/01 |
 | [505 - Etudial](https://archive.org/download/enrmp368_505_-_relix__1996-2013_/12_505_-_etudial.mp3) @ 2015, Enough Records | 8-bit, chiptune | 2025/01 |
 | [flipEMoff!! - this is love, but without it, im just a nobody...](https://archive.org/download/lf256mp3/01.%20flipEMoff%21%21%20-%20this%20is%20love%2C%20but%20without%20it%2C%20im%20just%20a%20nobody....mp3) @ 2024, Lost Frog Productions | mashcore | 2025/01 |
@@ -896,8 +896,8 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Intriga - Lost Cause](https://archive.org/download/EKTVA01/07_-_Intriga_-_Lost_Cause.flac) @ 2008, Ektoplazm | psychedelic trance | 2025/01 |
 | [Insatiable Void - Jammin With Jigarkhvar (Featuring noxpox)](https://archive.org/download/variis-sonis-album/23%20-%20Jammin%20With%20Jigarkhvar%20%28Featuring%20noxpox%29.mp3) @ 2024, Dawn of Darkness | noise, progressive trance | 2025/01 |
 | [Ash Electric - Kingdom Call (Extended Mix)](https://archive.org/download/SRS18213/Ash%20Electric%20-%20Kingdom%20Call%20-%2002%20Kingdom%20Call%20%28Extended%20Mix%29.flac) @ 2022, Silent Running Scandal | progressive trance | 2025/01 |
-| [4T Thieves - Fragment 7](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi488g_4t_thieves-fragment_7.ogg) @ 2024, Kahvi Collective | electronic | 2025/01 |
-| [4T Thieves - Fragment 15 (Bonus Track)](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi488o_4t_thieves-fragment_15__bonus_track_.ogg) @ 2024, Kahvi Collective | electronic | 2025/01 |
+| [4T Thieves - Fragment 7](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi488g_4t_thieves-fragment_7.ogg) @ 2024, Kahvi Collective | electronic | 2025/01 |
+| [4T Thieves - Fragment 15 (Bonus Track)](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi488o_4t_thieves-fragment_15__bonus_track_.ogg) @ 2024, Kahvi Collective | electronic | 2025/01 |
 | [Valance Drakes & Ivan Shopov - Worry is a Thin Stream of Fear](https://archive.org/download/AR-106/AR_106-VA-Vision-2024-FLAC-24bit.zip/AR_106-VA-Vision-2024-FLAC-24bit%2F09%20-%20Valance%20Drakes%20%26%20Ivan%20Shopov%20-%20Worry%20is%20a%20Thin%20Stream%20of%20Fear.flac) @ 2024, Abstrakt Reflections | electronic, idm | 2024/12 |
 | [Tribe of Astronauts - Stop All Wars](https://archive.org/download/nws.bpm0118/06%20Stop%20All%20Wars.mp3) @ 2022, Attenuation Circuit | dark ambient | 2024/12 |
 | [TOKEE - Меланхолия](https://archive.org/download/mhrk418/TOKEE%20-%20%D0%9B%D0%95%D0%AF%20-%2007%20%D0%9C%D0%B5%D0%BB%D0%B0%D0%BD%D1%85%D0%BE%D0%BB%D0%B8%D1%8F.mp3) @ 2024, Mahorka | electronic | 2024/12 |
@@ -905,12 +905,12 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [TOKEE - Путешествие](https://archive.org/download/mhrk418/TOKEE%20-%20%D0%9B%D0%95%D0%AF%20-%2001%20%D0%9F%D1%83%D1%82%D0%B5%D1%88%D0%B5%D1%81%D1%82%D0%B2%D0%B8%D0%B5.mp3) @ 2024, Mahorka | electronica | 2024/12 |
 | [Sven Phalanx - Thunderbolt](https://archive.org/download/mhrk417/Sven%20Phalanx%20-%20Hypnotized%20-%2008%20Thunderbolt.mp3) @ 2024, Mahorka | drone ambient | 2024/12 |
 | [Спутник - Самоубийце](https://archive.org/download/SPUTNIKRECORDS056/4%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%83%D0%B1%D0%B8%D0%B9%D1%86%D0%B5.mp3) @ 2010, Sputnik Records | garage rock | 2024/12 |
-| [Stellaterra - Altered State](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi464g_stellaterra-altered_state.ogg) @ 2022, Kahvi Collective | electronic, drone | 2024/12 |
+| [Stellaterra - Altered State](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi464g_stellaterra-altered_state.ogg) @ 2022, Kahvi Collective | electronic, drone | 2024/12 |
 | [Spiedkiks (feat. T. Klotz) - Same Shit Different Flies](https://archive.org/download/nws399/05%20Same%20Shit%20Different%20Flies.mp3) @ 2017, rec72 | electronic | 2024/12 |
 | [Hypercube - Plastic Wobbler](https://archive.org/download/AR-106/AR_106-VA-Vision-2024-FLAC-24bit.zip/AR_106-VA-Vision-2024-FLAC-24bit%2F04%20-%20Hypercube%20-%20Plastic%20Wobbler.flac) @ 2024, Abstrakt Reflections | electro | 2024/12 |
 | [Sonic Junkie & Vako T - Oblivious to the Passage of Time](https://archive.org/download/AR-106/AR_106-VA-Vision-2024-FLAC-24bit.zip/AR_106-VA-Vision-2024-FLAC-24bit%2F01%20-%20Sonic%20Junkie%20%26%20Vako%20T%20-%20Oblivious%20to%20the%20Passage%20of%20Time.flac) @ 2024, Abstrakt Reflections | electronic, idm | 2024/12 |
-| [Remote Guest List - Spores](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi487f_remote_guest_list-spores.ogg) @ 2024, Kahvi Collective | electronic | 2024/12 |
-| [Remote Guest List - Constant Burblings](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi487e_remote_guest_list-constant_burblings.ogg) @ 2024, Kahvi Collective | electronic, downtempo | 2024/12 |
+| [Remote Guest List - Spores](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi487f_remote_guest_list-spores.ogg) @ 2024, Kahvi Collective | electronic | 2024/12 |
+| [Remote Guest List - Constant Burblings](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi487e_remote_guest_list-constant_burblings.ogg) @ 2024, Kahvi Collective | electronic, downtempo | 2024/12 |
 | [Silence Is A Word - I Just Can't See For Lookin](https://archive.org/download/monoKraK297-SilenceIsAWord_Collages/04.%20%28monoKraK297%29%20Silence%20Is%20A%20Word%20%22I%20Just%20Can%27t%20See%20For%20Lookin%27%22.flac) @ 2024, monoKraK | progressive techno, bassmusic | 2024/12 |
 | [Silence Is A Word - Feeling Good](https://archive.org/download/monoKraK297-SilenceIsAWord_Collages/01.%20%28monoKraK297%29%20Silence%20Is%20A%20Word%20%22Feeling%20Good%22.flac) @ 2024, monoKraK | deep house | 2024/12 |
 | [moro & DJ BLDJ - far from home](https://archive.org/download/nws.bpm0187/10%20far%20from%20home.mp3) @ 2024, Monumental Netlabel | house | 2024/12 |
@@ -1121,10 +1121,10 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [TOKEE - Альбатрос (Asshole Galalaxy Remix)](https://archive.org/download/mhrk405/TOKEE%20-%20%D0%90%D0%BB%D1%8C%D0%B1%D0%B0%D1%82%D1%80%D0%BE%D1%81%20Remixes%20-%2007%20%D0%90%D0%BB%D1%8C%D0%B1%D0%B0%D1%82%D1%80%D0%BE%D1%81%20%28Asshole%20Galalaxy%20Remix%29.mp3) @ 2024, Mahorka | electronic, idm | 2024/08 |
 | [TOKEE - Альбатрос (Abdicant's Diomedea Mix)](https://archive.org/download/mhrk405/TOKEE%20-%20%D0%90%D0%BB%D1%8C%D0%B1%D0%B0%D1%82%D1%80%D0%BE%D1%81%20Remixes%20-%2002%20%D0%90%D0%BB%D1%8C%D0%B1%D0%B0%D1%82%D1%80%D0%BE%D1%81%20%28Abdicant%27s%20Diomedea%20Mix%29.mp3) @ 2024, Mahorka | electronic, idm, glitch | 2024/08 |
 | [Falling Down Escalators & Carl Brown - Sandwoast](https://archive.org/download/VariousArtists-PowerChordPlaylistVol02/Falling%20Down%20Escalators%20%26%20Someone%20Else%2009%20Sandwoast-%20The%20Peaks%20And%20Troughs%20Of.flac) @ 2007, Kill Your Own Archive | breakcore | 2024/08 |
-| [elAstrum - Sprout](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi483g_elastrum-sprout.ogg) @ 2024, Kahvi Collective | electronic | 2024/08 |
-| [elAstrum - The change is inevitable](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi483h_elastrum-the_change_is_inevitable.ogg) @ 2024, Kahvi Collective | electronic | 2024/08 |
-| [elAstrum - Originally from childhood](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi483d_elastrum-originally_from_childhood.ogg) @ 2024, Kahvi Collective | electronic | 2024/08 |
-| [elAstrum - Good Morning](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi483a_elastrum-good_morning.ogg) @ 2024, Kahvi Collective | electronica | 2024/08 |
+| [elAstrum - Sprout](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi483g_elastrum-sprout.ogg) @ 2024, Kahvi Collective | electronic | 2024/08 |
+| [elAstrum - The change is inevitable](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi483h_elastrum-the_change_is_inevitable.ogg) @ 2024, Kahvi Collective | electronic | 2024/08 |
+| [elAstrum - Originally from childhood](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi483d_elastrum-originally_from_childhood.ogg) @ 2024, Kahvi Collective | electronic | 2024/08 |
+| [elAstrum - Good Morning](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi483a_elastrum-good_morning.ogg) @ 2024, Kahvi Collective | electronica | 2024/08 |
 | [Captive Portal - Own The Night (Curtis Bay Remix)](https://archive.org/download/enrmp532_captive_portal_-_own_the_night__the_remixes/01_captive_portal_-_own_the_night__curtis_bay_remix_.mp3) @ 2024, Enough Records | triphop | 2024/08 |
 | [Captive Portal - Own The Night (Captive Portal Remake)](https://archive.org/download/enrmp532_captive_portal_-_own_the_night__the_remixes/09_captive_portal_-_own_the_night__captive_portal_remake_.mp3) @ 2024, Enough Records | hard trance | 2024/08 |
 | [Wusa - WUSA](https://archive.org/download/yesno112/13.%20WUSA.mp3) @ 2024, Yes No Wave Music | world, tribal, ethno | 2024/08 |
@@ -1232,7 +1232,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Palancar - Melting Into The Sun](https://archive.org/download/Palancar_HaloOfLight/Palancar%20-%20Halo%20of%20Light%20-%201-1%20-%202024%20-%2002-11-Melting%20Into%20The%20Sun.flac) @ 2024, Emergent World | downtempo, ambient | 2024/05 |
 | [Monof - Rejected feat.HatsuneMiku](https://archive.org/download/lf230mp3/04.%20Monof%20-%20Rejected%20feat.HatsuneMiku.mp3) @ 2024, Lost Frog Productions | mashcore | 2024/05 |
 | [Counterfly - the only land where (alec troniq remix)](http://www.broque.de/Music/brq147_-_counterfly_-_the_only_land_where/brq147_-_counterfly_-_the_only_land_where_-_02_the_only_land_where_alec_troniq_remix.mp3) @ 2023, Broque | electro house | 2024/05 |
-| [Clemens Acidus - Cyclic Lockdown](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi482b_clemens_acidus-cyclic_lockdown.ogg) @ 2024, Kahvi Collective | electronic | 2024/05 |
+| [Clemens Acidus - Cyclic Lockdown](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi482b_clemens_acidus-cyclic_lockdown.ogg) @ 2024, Kahvi Collective | electronic | 2024/05 |
 | [Pastel Boi - good at math](https://archive.org/download/ende585-pastel-boi-autumnisms-collected/07%20-%20%20pastel%20boi%20-%20good%20at%20math.flac) @ 2024, ENDE Records | hiphop | 2024/05 |
 | [Gorje Hewek - That In It](https://archive.org/download/f_frag016/frag016_-_04_gorje_hewek_-_that_in_it.mp3) @ 2011, Fuselab | microhouse, deep house | 2024/05 |
 | [Frunk29 - Skorotechno](https://archive.org/download/nws.bpm0162/03%20Skorotechno.mp3) @ 2009, Electronica Netlabel | micro house | 2024/05 |
@@ -1327,8 +1327,8 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Julien Ash + Antonella Eye Porcelluzzi - I Tuoi Pensieri Sono Veri](https://archive.org/download/mhrk381a/Julien%20Ash%20%2B%20Antonella%20Eye%20Porcelluzzi%20-%20Non%20Uccidere%20Il%20Pesce%20d%27Oro%20-%2006%20I%20Tuoi%20Pensieri%20Sono%20Veri.mp3) @ 2024, Mahorka | neo classic | 2024/04 |
 | [Feelgood - Jamie Lidell - Vicnet Mix](https://archive.org/download/Mr_Hadopi-5123/Vicnet_-_11_-_Feelgood_-_Jamie_Lidell_-_Vicnet_Mix.mp3) @ 2010, Da ! Heard It Records | electro funk | 2024/04 |
 | [Vicnet - Paper Eyeballs Part XXIII](https://archive.org/download/Mr_Hadopi-5123/Vicnet_-_09_-_Paper_Eyeballs_Part_XXIII.mp3) @ 2010, Da ! Heard It Records | electro funk | 2024/04 |
-| [Brioskj - All that you can't leave behind](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi479g_brioskj-all_that_you_cant_leave_behind.ogg) @ 2023, Kahvi Collective | downtempo | 2024/04 |
-| [Remote Guest List - When angels descend](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi479p_remote_guest_list-when_angels_descend.ogg) @ 2023, Kahvi Collective | downtempo | 2024/04 |
+| [Brioskj - All that you can't leave behind](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi479g_brioskj-all_that_you_cant_leave_behind.ogg) @ 2023, Kahvi Collective | downtempo | 2024/04 |
+| [Remote Guest List - When angels descend](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi479p_remote_guest_list-when_angels_descend.ogg) @ 2023, Kahvi Collective | downtempo | 2024/04 |
 | [Jazzaria.com - Glassy Weasel](https://archive.org/download/glassy-weasel/glassy-weasel.flac) @ 2024, Jazzaria | neo classic | 2024/04 |
 | [Julien Ash + Antonella Eye Porcelluzzi - I Tuoi Pensieri](https://archive.org/download/mhrk381b/Julien%20Ash%20%2B%20Antonella%20Eye%20Porcelluzzi%20-%20Il%20Pesce%20d%27Oro%20EP%20-%2001%20I%20Tuoi%20Pensieri.mp3) @ 2024, Mahorka | neo classic | 2024/04 |
 | [Harrison Downes - Bleed For Me (One Million Toys Remix)](https://archive.org/download/digital-diamonds-103/%5BDigitalDiamonds103%5D_A2_Harrison_Downes_-_Bleed_For_Me_%28One_Million_Toys_Remix%29.mp3) @ 2024, Digital Diamonds | dark progressive | 2024/04 |
@@ -1349,9 +1349,9 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Skyjelly - Yep Hassu (Brainquake remix)](https://archive.org/download/mhrk382/Skyjelly%20-%20Spirit%20Guide%20%D9%85%E2%80%8B%E2%80%8B%E2%80%8B%D8%B1%E2%80%8B%E2%80%8B%E2%80%8B%D8%B4%E2%80%8B%E2%80%8B%E2%80%8B%D8%AF%20%D8%AD%E2%80%8B%E2%80%8B%E2%80%8B%D9%82%E2%80%8B%E2%80%8B%E2%80%8B%D9%8A%E2%80%8B%E2%80%8B%E2%80%8B%D9%82%E2%80%8B%E2%80%8B%E2%80%8B%20-%2014%20Yep%20Hassu%20%28Brainquake%20remix%29.mp3) @ 2024, Mahorka | drum'n'bass | 2024/03 |
 | [Skyjelly - Accidents (Greyscape's test mix 2)](https://archive.org/download/mhrk382/Skyjelly%20-%20Spirit%20Guide%20%D9%85%E2%80%8B%E2%80%8B%E2%80%8B%D8%B1%E2%80%8B%E2%80%8B%E2%80%8B%D8%B4%E2%80%8B%E2%80%8B%E2%80%8B%D8%AF%20%D8%AD%E2%80%8B%E2%80%8B%E2%80%8B%D9%82%E2%80%8B%E2%80%8B%E2%80%8B%D9%8A%E2%80%8B%E2%80%8B%E2%80%8B%D9%82%E2%80%8B%E2%80%8B%E2%80%8B%20-%2013%20Accidents%20%28Greyscape%27s%20test%20mix%202%29.mp3) @ 2024, Mahorka | psychedelic rock | 2024/03 |
 | [Skyjelly - Seamagnet (Nicholas Langley remix)](https://archive.org/download/mhrk382/Skyjelly%20-%20Spirit%20Guide%20%D9%85%E2%80%8B%E2%80%8B%E2%80%8B%D8%B1%E2%80%8B%E2%80%8B%E2%80%8B%D8%B4%E2%80%8B%E2%80%8B%E2%80%8B%D8%AF%20%D8%AD%E2%80%8B%E2%80%8B%E2%80%8B%D9%82%E2%80%8B%E2%80%8B%E2%80%8B%D9%8A%E2%80%8B%E2%80%8B%E2%80%8B%D9%82%E2%80%8B%E2%80%8B%E2%80%8B%20-%2012%20Seamagnet%20%28Nicholas%20Langley%20remix%29.mp3) @ 2024, Mahorka | electronic | 2024/03 |
-| [Tom Bragl - Hybris](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi480f_tom_bragl-hybris.ogg) @ 2024, Kahvi Collective | electronic | 2024/03 |
-| [Tom Bragl - Neon place like home](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi480c_tom_bragl-neon_place_like_home.ogg) @ 2024, Kahvi Collective | electronic | 2024/03 |
-| [Tom Bragl - Oldest light](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi480d_tom_bragl-oldest_light.ogg) @ 2024, Kahvi Collective | electronic | 2024/03 |
+| [Tom Bragl - Hybris](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi480f_tom_bragl-hybris.ogg) @ 2024, Kahvi Collective | electronic | 2024/03 |
+| [Tom Bragl - Neon place like home](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi480c_tom_bragl-neon_place_like_home.ogg) @ 2024, Kahvi Collective | electronic | 2024/03 |
+| [Tom Bragl - Oldest light](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi480d_tom_bragl-oldest_light.ogg) @ 2024, Kahvi Collective | electronic | 2024/03 |
 | [XPURM - EVLYM](https://mirror.dotplex.de/tonatom/media/144/FLAC/tonAtom.144-XPURM-RUPMX-11-EVLYM.flac) @ 2023, tonAtom | electronic, neo classic | 2024/03 |
 | [XPURM - SQPTY](https://mirror.dotplex.de/tonatom/media/144/FLAC/tonAtom.144-XPURM-RUPMX-10-SQPTY.flac) @ 2023, tonAtom | electronic, ambient | 2024/03 |
 | [XPURM - AVAVA](https://mirror.dotplex.de/tonatom/media/144/FLAC/tonAtom.144-XPURM-RUPMX-01-AVAVA.flac) @ 2023, tonAtom | electronic, triphop | 2024/03 |
@@ -1369,11 +1369,11 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Dissolved - Sea Above (Sweguno 'Blue Ocean Event' Mix)](https://archive.org/download/dissolved-i-flux-rmx/Dissolved%20-%20Island%20Flux%20Remixes%20-%2016%20Sea%20Above%20%28Sweguno%20%27Blue%20Ocean%20Event%27%20Mix%29.flac) @ 2023, Section 27 | electronic | 2024/03 |
 | [Dissolved - Haurient Smalt (The Space Between Numbers Remix)](https://archive.org/download/dissolved-i-flux-rmx/Dissolved%20-%20Island%20Flux%20Remixes%20-%2014%20Haurient%20Smalt%20%28The%20Space%20Between%20Numbers%20Remix%29.flac) @ 2023, Section 27 | ambient | 2024/03 |
 | [Dissolved - Sea Above (Room of Wires Remix)](https://archive.org/download/dissolved-i-flux-rmx/Dissolved%20-%20Island%20Flux%20Remixes%20-%2008%20Sea%20Above%20%28Room%20of%20Wires%20Remix%29.flac) @ 2023, Section 27 | electronic | 2024/03 |
-| [Abdicant - Varroa](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi479n_abdicant-varroa.ogg) @ 2023, Kahvi Collective | electronic, downtempo | 2024/03 |
-| [Abdicant - Silent Voids](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi477q_abdicant-silent_voids.ogg) @ 2023, Kahvi Collective | electronic, downtempo | 2024/03 |
-| [Abdicant - Proton Decay](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi477p_abdicant-proton_decay.ogg) @ 2023, Kahvi Collective | electronic, downtempo | 2024/03 |
-| [Abdicant - Dark Era](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi477o_abdicant-dark_era.ogg) @ 2023, Kahvi Collective | electronic, downtempo | 2024/03 |
-| [Abdicant - Fractured](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi477e_abdicant-fractured.ogg) @ 2023, Kahvi Collective | downtempo | 2024/03 |
+| [Abdicant - Varroa](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi479n_abdicant-varroa.ogg) @ 2023, Kahvi Collective | electronic, downtempo | 2024/03 |
+| [Abdicant - Silent Voids](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi477q_abdicant-silent_voids.ogg) @ 2023, Kahvi Collective | electronic, downtempo | 2024/03 |
+| [Abdicant - Proton Decay](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi477p_abdicant-proton_decay.ogg) @ 2023, Kahvi Collective | electronic, downtempo | 2024/03 |
+| [Abdicant - Dark Era](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi477o_abdicant-dark_era.ogg) @ 2023, Kahvi Collective | electronic, downtempo | 2024/03 |
+| [Abdicant - Fractured](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi477e_abdicant-fractured.ogg) @ 2023, Kahvi Collective | downtempo | 2024/03 |
 | [Pedro Linde - Ama tu ritmo, Chiara](https://archive.org/download/fortin018/fortin018-05-Pedro_Linde-Motu_proprio-Ama_tu_ritmo_Chiara.flac) @ 2024, Ruidemos | neoclassic, electro acoustic | 2024/03 |
 | [Pedro Linde - Podorozh](https://archive.org/download/fortin018/fortin018-04-Pedro_Linde-Motu_proprio-Podorozh.flac) @ 2024, Ruidemos | neoclassic, electro acoustic | 2024/03 |
 | [Pedro Linde - Motu proprio](https://archive.org/download/fortin018/fortin018-03-Pedro_Linde-Motu_proprio-Motu_proprio.flac) @ 2024, Ruidemos | neoclassic, electro acoustic | 2024/03 |
@@ -1531,7 +1531,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [constraint programming - instantiality 0](https://archive.org/download/kellerloch-009/01%20-%20instantiality%200.mp3) @ 2005, [Kellerloch](https://archive.org/details/kellerloch) | electronic, acid | 2024/01 |
 | [Ayankoko - AntiDark](https://archive.org/download/ayan-dub-anti-dark/1%20AntiDark.mp3) @ 2023, [Ayan Records](https://archive.org/details/ayan-records) | progressive techno | 2024/01 |
 | [Achell - Ceylon Plain](https://archive.org/download/achell-star-atlas/06.Ceylon%20Plain.flac) @ 2023, [Mindblasting](https://mindblasting.wordpress.com/) | idm, breakcore | 2024/01 |
-| [Cognition Delay - Sea Change](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi468l_cognition_delay-sea_change.ogg) @ 2022, Kahvi Collective | downtempo, acid | 2024/01 |
+| [Cognition Delay - Sea Change](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi468l_cognition_delay-sea_change.ogg) @ 2022, Kahvi Collective | downtempo, acid | 2024/01 |
 | [Leevil - Glypho's Mate](https://archive.org/download/Leevil-ImGonnaSmashThis8Track/09%20Glypho%27s%20Mate.flac) @ 2017, Kill Your Own Archive | electro, industrial | 2024/01 |
 | [Leevil - White Cider Freight Train Rider](https://archive.org/download/Leevil-ImGonnaSmashThis8Track/14%20White%20Cider%20Freight%20Train%20Rider.flac) @ 2017, Kill Your Own Archive | industrial | 2024/01 |
 | [Audio Compress & Polyklinik - Kikelet](https://archive.org/download/enrmp525_audio_compress___polyklinik_-_bloom/03_audio_compress___polyklinik_-_kikelet.mp3) @ 2023, Enough Records | ambient | 2024/01 |
@@ -1673,7 +1673,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Alex Mason - Fourth Dimension](https://archive.org/download/HAZE394_201703/03.mp3) @ 2017, HAZE Netlabel | ambient | 2023/09 |
 | [Aestrid Byrne - High Tea With Magellan](https://archive.org/download/HighTeaWithMagellan/01HighTeaWithMagellan.flac) @ 1998, [Thomas Fahy](https://archive.org/details/@tom_fahy) | piano, classic | 2023/09 |
 | [Abdicant - Signs and Symptoms](https://archive.org/download/mhrk350/Abdicant%20-%20I%20Am%20Not%20Sure%20How%20This%20Makes%20Me%20Feel%20-%2002%20Signs%20and%20Symptoms.mp3) @ 2023, Mahorka | ambient | 2023/09 |
-| [Xerxes - Let it go (Phobium Remix)](https://kahvi.micksam7.com/kahvi327z3_xerxes-let_it_go_%28phobium_remix%29.ogg) @ 2012, Kahvi Collective | ambient | 2023/08 |
+| [Xerxes - Let it go (Phobium Remix)](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi327z3_xerxes-let_it_go_%28phobium_remix%29.ogg) @ 2012, Kahvi Collective | ambient | 2023/08 |
 | [X.D.D. - Super Massive Black Hole](https://archive.org/download/xdd006-x.d.d.-vol-06/%28XDD006%29%2001.%20X.D.D.%20-%20Super%20Massive%20Black%20Hole_Vol06.flac) @ 2023, X-static Dance Departement | techno | 2023/08 |
 | [ViViTA - Stormy Day](https://archive.org/download/Roots0046/05-StormyDay.mp3) @ 2016, Death Roots Syndicate | alternative country | 2023/08 |
 | [ViViTA - I Know And Believe](https://archive.org/download/Roots0046/03-IKnowAndBelieve.mp3) @ 2016, Death Roots Syndicate | alternative country | 2023/08 |
@@ -2180,7 +2180,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Morgen Wurde und Tis - Weist (feat. Georges Emmanuel Schneider)](http://www.broque.de/Music/brq134a_-_morgen_wurde_und_tis_-_zeitigt_2025remaster/brq134a_-_morgen_wurde_und_tis_-_zeitigt_-_04_weist_-_feat_georges_emmanuel_schneider_2025remaster.mp3) @ 2020, Broque | deep house, ambient techno | 2020/12 |
 | [Morgen Wurde und Tis - Birgt (feat. Maria Estrella)](http://www.broque.de/Music/brq134a_-_morgen_wurde_und_tis_-_zeitigt_2025remaster/brq134a_-_morgen_wurde_und_tis_-_zeitigt_-_02_birgt_-_feat_maria_estrella_2025remaster.mp3) @ 2020, Broque | deep house, ambient techno | 2020/12 |
 | [Mos Emvy - Coming For You](https://assets.blocsonic.com/releases/fortyfives/bs450058/02-ComingForYou_192kb.mp3) @ 2020, blocSonic | hiphop, downtempo | 2020/12 |
-| [Mikael Fyrek - Bau](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi432b_mikael_fyrek-bau.ogg) @ 2020, Kahvi Collective | downtempo, electronic | 2020/11 |
+| [Mikael Fyrek - Bau](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi432b_mikael_fyrek-bau.ogg) @ 2020, Kahvi Collective | downtempo, electronic | 2020/11 |
 | [Moki Mcfly - In darkness](https://archive.org/download/mhrk253/Moki%20Mcfly%20-%20Tasaday%20-%2013%20In%20darkness.mp3) @ 2020, Mahorka | acid jazz | 2020/09 |
 | [Moki Mcfly - Eternal Recurrence](https://archive.org/download/mhrk253/Moki%20Mcfly%20-%20Tasaday%20-%2014%20Eternal%20Recurrence.mp3) @ 2020, Mahorka | triphop | 2020/09 |
 | [Moki Mcfly - Fish, star, flower, run, grow](https://archive.org/download/mhrk253/Moki%20Mcfly%20-%20Tasaday%20-%2012%20Fish%2C%20star%2C%20flower%2C%20run%2C%20grow.mp3) @ 2020, Mahorka | triphop | 2020/09 |
@@ -2269,7 +2269,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Suburban Drugdealers - Getting on That Line](https://archive.org/download/Roots0110/Roots0110-VariousArtists-TheDeathRootsSyndicate-VolumeXflac.zip/Roots0110%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20X%20%28FLAC%29%2F08%20-%20Suburban%20Drugdealers%20-%20Getting%20on%20That%20Line.flac) @ 2019, Death Roots Syndicate | alternative country | 2019/06 |
 | [Skunk Ruckus - East Virginia](https://archive.org/download/Roots0110/Roots0110-VariousArtists-TheDeathRootsSyndicate-VolumeXflac.zip/Roots0110%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20X%20%28FLAC%29%2F05%20-%20Skunk%20Ruckus%20-%20East%20Virginia.flac) @ 2019, Death Roots Syndicate | alternative country | 2019/06 |
 | [Chicken Diamond - Deep Black Hole](https://archive.org/download/Roots0110/Roots0110-VariousArtists-TheDeathRootsSyndicate-VolumeXflac.zip/Roots0110%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20X%20%28FLAC%29%2F06%20-%20Chicken%20Diamond%20-%20Deep%20Black%20Hole.flac) @ 2019, Death Roots Syndicate | hard rock | 2019/06 |
-| [220 Halton Sol 817](https://files.scene.org/view/music/groups/kahvicollective/kahvi416z_220_halton-sol_817.ogg) @ 2018, Kahvi Collective | ambient | 2019/06 |
+| [220 Halton - Sol 817](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi416z_220_halton-sol_817.ogg) @ 2018, Kahvi Collective | ambient | 2019/06 |
 | [Sebon - This Guy Is Falling](https://archive.org/download/bump217/bump217_05-sebon-this_guy_is_falling.mp3) @ 2019, Bump Foot | electro house | 2019/06 |
 | [Sebon - Youth Don't](https://archive.org/download/bump217/bump217_04-sebon-youth_dont.mp3) @ 2019, Bump Foot | electro house | 2019/06 |
 | [Explicite - Je suis le diable](https://archive.org/download/pi119/pi119_12_Explicite_-_Je_suis_le_diable.flac) @ 2018, Politiquement !ncorrect | hiphop | 2019/06 |
@@ -2440,8 +2440,8 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Jazzdefector & Nulix - I'll Walk With You...](https://archive.org/download/JazzdefectorNulix-NorthSW/01.%20Jazzdefector%20%26%20Nulix%20-%20I%27ll%20Walk%20With%20You....flac) @ 2017, Silent Flow | ambient | 2017/12 |
 | [Bralitz - Uncle Frank](https://archive.org/download/BSMX0169/00-BSMX0169_FLAC.zip/00-BSMX0169_FLAC%2F2017%20-%20Bralitz%20-%20Bralitz%20II%2F02%20-%20Uncle%20Frank.flac) @ 2017, blocSonic | alternative rock | 2017/10 |
 | [Gabriel Vitel - New New World](https://archive.org/download/GabrielVitelNewNewWorld/GabrielVitel-NewNewWorld.mp3) @ 2017, Broque | tech house | 2017/10 |
-| [Ciarán Byrne - Walking with Whistlers](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi387g_ciaran_byrne-walking_with_whistlers_%28remastered%29.ogg "https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi387g_ciaran_byrne-walking_with_whistlers_&#40;remastered&#41;.ogg") @ 2017, Kahvi Collective | melodic electronic | 2017/09 |
-| [Ciarán Byrne - Cluasa](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi387p_ciaran_byrne-cluasa_%28remastered%29.ogg "https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi387p_ciaran_byrne-cluasa_&#40;remastered&#41;.ogg") @ 2017, Kahvi Collective | melodic electronic | 2017/09 |
+| [Ciarán Byrne - Walking with Whistlers](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi387g_ciaran_byrne-walking_with_whistlers_(remastered).ogg) @ 2017, Kahvi Collective | melodic electronic | 2017/09 |
+| [Ciarán Byrne - Cluasa](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi387p_ciaran_byrne-cluasa_%28remastered%29.ogg) @ 2017, Kahvi Collective | melodic electronic | 2017/09 |
 | [Antic Clay - Mechanically Separated Blues](https://archive.org/download/Roots0065/Roots0065-VariousArtists-TheDeathRootsSyndicate-VolumeViflac.zip/Roots0065%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20VI%20%28FLAC%29%2F22%20-%20Antic%20Clay%20-%20Mechanically%20Separated%20Blues.flac) @ 2017, Death Roots Syndicate | alternative country | 2017/09 |
 | [Dvanov - Layers](https://archive.org/download/Roots0065/Roots0065-VariousArtists-TheDeathRootsSyndicate-VolumeViflac.zip/Roots0065%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20VI%20%28FLAC%29%2F16%20-%20Dvanov%20-%20Layers.flac) @ 2017, Death Roots Syndicate | alternative country | 2017/09 |
 | [Dead Bronco - Stop Killing All My Friends](https://archive.org/download/Roots0065/Roots0065-VariousArtists-TheDeathRootsSyndicate-VolumeViflac.zip/Roots0065%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20VI%20%28FLAC%29%2F14%20-%20Dead%20Bronco%20-%20Stop%20Killing%20All%20My%20Friends.flac) @ 2017, Death Roots Syndicate | alternative country | 2017/09 |
@@ -2450,7 +2450,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Jeremiah Crow - Blood, Skulls, and Bats](https://archive.org/download/Roots0065/Roots0065-VariousArtists-TheDeathRootsSyndicate-VolumeViflac.zip/Roots0065%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20VI%20%28FLAC%29%2F08%20-%20Jeremiah%20Crow%20-%20Blood%2C%20Skulls%2C%20and%20Bats.flac) @ 2017, Death Roots Syndicate | alternative country | 2017/09 |
 | [Drop Jaw John - God Can You Help Me](https://archive.org/download/Roots0065/Roots0065-VariousArtists-TheDeathRootsSyndicate-VolumeViflac.zip/Roots0065%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20VI%20%28FLAC%29%2F07%20-%20Drop%20Jaw%20John%20-%20God%20Can%20You%20Help%20Me.flac) @ 2017, Death Roots Syndicate | alternative country | 2017/09 |
 | [Antic Clay - Mechanically Separated Blues](https://archive.org/download/Roots0065/Roots0065-VariousArtists-TheDeathRootsSyndicate-VolumeViflac.zip/Roots0065%20-%20Various%20Artists%20-%20The%20Death%20Roots%20Syndicate-%20Volume%20VI%20%28FLAC%29%2F22%20-%20Antic%20Clay%20-%20Mechanically%20Separated%20Blues.flac) @ 2017, Death Roots Syndicate | alternative country | 2017/09 |
-| [4T Thieves - Amber](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi387e_4t_thieves-amber.ogg) @ 2017, Kahvi Collective | electronic | 2017/09 |
+| [4T Thieves - Amber](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi387e_4t_thieves-amber.ogg) @ 2017, Kahvi Collective | electronic | 2017/09 |
 | [Geolm - Cruise Control Battle (on the highway)](https://archive.org/download/Nu-Logic088/03.%20Geolm%20-%20Cruise%20Control%20Battle%20%28on%20the%20highway%29.mp3) @ 2017, Nu Logic | electronic, electro house | 2017/09 |
 | [4T Thieves - Aqua](https://archive.org/download/mhrk183/4t%20Thieves%20-%20Details%20-%2006%20Aqua.mp3) @ 2017, Mahorka | electronic | 2017/09 |
 | [Gabriel Vitel - Unknown Places](https://archive.org/download/GabrielVitelNewNewWorld/GabrielVitel-UnknownPlaces.mp3) @ 2017, Broque | house | 2017/07 |
@@ -2808,7 +2808,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Allel - HA](https://archive.org/download/bump183/bump183_01-allel-ha.mp3) @ 2013, Bump Foot | hard trance | 2013/07 |
 | [Omara - Sleepwalker](https://archive.org/details/omaramusic046/03_omara_-_sleepwalker.mp3) @ 2012, omaramusic | minimal techno | 2013/07 |
 | [The Scallions - Reflections](https://archive.org/download/BSXE0007/01-10-Reflections_192kb.mp3) @ 2013, blocSonic | alternative rock | 2013/07 |
-| [Ciarán Byrne - Untitled](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi322j_ciaran_byrne-untitled.ogg) @ 2012, Kahvi Collective | melodic electronic | 2013/07 |
+| [Ciarán Byrne - Untitled](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi322j_ciaran_byrne-untitled.ogg) @ 2012, Kahvi Collective | melodic electronic | 2013/07 |
 | [Земляничная Поляна \- Встречай](https://archive.org/download/ZPNaMosty...2010/01..mp3) @ 2010, o2label | folk pop | 2013/07 |
 | [Spuk - Flesh Eating Robot](https://archive.org/download/monokrak138SpukparanoidElements/Spuk_Flesh_Eating_Robot.wav) @ 2013, monoKraK | minimal techno | 2013/07 |
 | [Pasquale Maassen - while you are cooking](https://archive.org/download/omaramusic033/03_pasqualeMaassen_-_while_you_are_cooking.mp3) @ 2011, Omaramusic | acid techno | 2013/07 |
@@ -2851,7 +2851,7 @@ This list is dedicated to music lovers that like to dive into the beautiful worl
 | [Penthotal - Moment Of Deep Through](https://archive.org/download/eph037Penthotal-InstabilePt.1whenActingAsAParticle/05_momentOfDeepThrough.mp3) @ 2012, Ephedrina | electronic, idm, dubstep | 2012/08 |
 | [IL LEPROTTO - La Belle Epoque (Dgtlmonkey Remix)](https://archive.org/download/SOSLP041/SOSLP041_02-IL_LEPROTTO-La_Belle_Epoque_Dgtlmonkey_Remix.mp3) @ 2012, Sostanze Records | electro | 2012/08 |
 | [Chromatic - Heavy Ragtime](https://archive.org/download/Starblendmoon/27.Heavy_Ragtime_Chromatic_Starblendmoon.mp3) @ 2012, Le Colibri Nécrophile | experimental | 2012/08 |
-| [4T Thieves - A moment of power](https://ftp.scene.org/pub/music/groups/kahvicollective/kahvi320h_4t_thieves-a_moment_of_power.ogg) @ 2011, Kahvi Collective | electronic | 2012/05 |
+| [4T Thieves - A moment of power](https://archive.scene.org/pub/music/groups/kahvicollective/kahvi320h_4t_thieves-a_moment_of_power.ogg) @ 2011, Kahvi Collective | electronic | 2012/05 |
 | [Finn - Lay It Down Slow](https://archive.org/download/deepx164LL/deepx164LL-03_-_Finn_-_Lay_It_Down_Slow.flac) @ 2012, Deep-X Recordings | electro pop, electro house | 2012/05 |
 | [Armed - South Nocum (Frances Lerouge's Bicos & Apertas Mix)](https://archive.org/download/rwclub014/06.armed-SouthNocumfrancesLerougesBicosApertasMix.mp3) @ 2011, [Rawmatroid](https://archive.org/download/rawmatroid) | electro house | 2012/04 |
 | [DJ Anarxx - Youre Still Nini](https://archive.org/download/RRR008/RRR008_A_DJ_Anarxx_-_Youre_Still_Nini.flac) @ 2011, Ringe Raja Records | gypsycore, breakcore | 2012/03 |
